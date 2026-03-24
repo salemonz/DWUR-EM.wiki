@@ -2,7 +2,7 @@
 
 ***
 
-### /========== What is DWUR? ==========\
+### What is DWUR?
 
 Distant Worlds Universe Refreshed started as a mod compilation a few years back. At first I thought I might just cobble together a collection of the various DWU mods I had enjoyed over the years.
 
