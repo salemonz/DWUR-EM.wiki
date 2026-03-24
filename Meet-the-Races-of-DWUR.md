@@ -37,7 +37,7 @@ TIER D — Underdogs
 
 # Abbidon [TIER C]
 
-<img width="1553" height="636" alt="Abbidon" src="https://github.com/user-attachments/assets/d4cdde93-4bed-47b8-a232-5742938b50fb" />
+<img height="636" alt="Abbidon" src="https://github.com/user-attachments/assets/d4cdde93-4bed-47b8-a232-5742938b50fb" />
 
 Weapon Preference: Beams and Area-Effect with Ion support
 Government: No preference (random)
