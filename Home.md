@@ -32,7 +32,7 @@ Quite a bit, actually. DWUR added/edited:
 
 # Oh, you use generative AI in your images? Yuck.
 
-I do use genAI in my workflow, yes, along with my various photo editing and 3d software. I'm a former freelance graphic designer and journalist. I know many "real" artists (I am not one). I'm a Dad and a spouse with much less time for gaming and not much money for an art budget. DUWR has a few thousand images in it (probably $10k-$20k if I commissioned all of it). DWUR will always be free. It's for a 15+ year old game. I've made my peace with it.
+I do use genAI in my workflow, yes, along with my various photo editing and 3d software. I'm a former freelance graphic designer and journalist. I know many "real" artists (I am not one). DUWR has a few thousand images in it (probably $10k-$20k if I commissioned all of it). DWUR will always be free. It's for a 15+ year old game. I've made my peace with it.
 
 # DWUR-EM (Expansion Mod Version!)
 
