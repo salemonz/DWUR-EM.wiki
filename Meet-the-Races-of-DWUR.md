@@ -34,7 +34,7 @@ TIER D — Underdogs
   intelligence, passive nature, or lack of ambition. They offer a more
   challenging or unconventional playstyle.
 
-## Abbidon [TIER C]
+# Abbidon [TIER C]
 
 Weapon Preference: Beams and Area-Effect with Ion support
 Government: No preference (random)
@@ -49,10 +49,9 @@ The Abbidon did eventually move out into space, but only after they were forced 
 Their disinterest in material wealth makes them unlikely trading partners, and they show little enthusiasm for war or expansion. When encountered as pirates, Abbidon factions are opportunistic scavengers at best, lacking the aggression or ambition to mount organized raids. They are far more likely to flee than fight, content to pick over what others leave behind.
 
 Abbidon inhabit the oceans and coastal shallows of Ocean planets, where they build modest communities beneath the waves. They may also colonize Marshy Swamp worlds where the waterways suit their undulating form of locomotion.
--e 
-================================================================================
 
-Ackdarians [TIER C]
+
+# Ackdarians [TIER C]
 
 Weapon Preference: Torpedoes
 
