@@ -403,13 +403,15 @@ Their preferred habitats are the lowland plains of Continental or Marshy Swamp p
 
 # Ikkuro [TIER C]
 
-Weapon Preference: Phasers and Assault Pods
+<img width="1553" alt="Ikkuro" src="https://github.com/user-attachments/assets/d59aa187-2447-402d-9fdc-362845a0debe" />
 
-Government: No preference (random)
+**Weapon Preference:** Phasers and Assault Pods
 
-Summary: Muscular primates who are expert mechanics and boarding specialists. S2F7 RepairBot technology, phaser weapons, heavy assault pod loadouts for capturing enemy ships.
+**Government:** No preference (random)
 
-Lore: The Ikkuro are large, muscular primates with short brown-red fur. They have very large, widely-spaced ears that enable them to precisely determine the location of sounds. This ability gives them rudimentary sonar skills, allowing them to "see" in the dark. They tend to be intelligent and aggressive, though cautious. Ikkuro are often short-tempered, and when provoked or threatened they can quickly become violent. Despite this, they are generally gentle and affectionate to those they know well.
+**Summary:** Muscular primates who are expert mechanics and boarding specialists. S2F7 RepairBot technology, phaser weapons, heavy assault pod loadouts for capturing enemy ships.
+
+**Lore:** The Ikkuro are large, muscular primates with short brown-red fur. They have very large, widely-spaced ears that enable them to precisely determine the location of sounds. This ability gives them rudimentary sonar skills, allowing them to "see" in the dark. They tend to be intelligent and aggressive, though cautious. Ikkuro are often short-tempered, and when provoked or threatened they can quickly become violent. Despite this, they are generally gentle and affectionate to those they know well.
 
 They are extremely capable mechanics. Ikkuro can repair nearly any type of machinery. They also confidently reverse-engineer new devices they encounter. In fact, they often end up improving the machine when they reassemble it. This natural mechanical predisposition has led the Ikkuro to develop the S2F7 RepairBot, an advanced repair robot that can swiftly fix damage to starships, even while they are in battle.
 
@@ -425,13 +427,15 @@ Their typical habitats are tree-dwellings high in the forest canopies on Contine
 
 # Jintus [TIER C]
 
-Weapon Preference: Railguns
+<img width="1553" alt="Jintus" src="https://github.com/user-attachments/assets/e6a0da6d-d279-4f23-b034-d3cf9511c4e4" />
 
-Government: Despotism (preferred), Smuggler preferred pirate playstyle
+**Weapon Preference:** Railguns
 
-Summary: Pack-dwelling rodents who manipulate stronger races into fighting their battles. High alliance priority, railgun weapons. Prolific breeders, aggressive hunters.
+**Government:** Despotism (preferred), Smuggler preferred pirate playstyle
 
-Lore: The Jintus are small brown- and gray-skinned rodents. They often get themselves into some form of conflict, however they are not very enthusiastic about fighting directly. Instead, they draw in their allies to fight their battles for them, using their chosen friends as the intimidation factor in any war. The Jintus favor races they consider to be strong and able to win wars for them.
+**Summary:** Pack-dwelling rodents who manipulate stronger races into fighting their battles. High alliance priority, railgun weapons. Prolific breeders, aggressive hunters.
+
+**Lore:** The Jintus are small brown- and gray-skinned rodents. They often get themselves into some form of conflict, however they are not very enthusiastic about fighting directly. Instead, they draw in their allies to fight their battles for them, using their chosen friends as the intimidation factor in any war. The Jintus favor races they consider to be strong and able to win wars for them.
 
 This talent for manipulation is reflected in their exceptionally high alliance priority — among the highest of any race in the galaxy. The Jintus invest heavily in diplomatic gifts and relationship maintenance, not out of genuine friendship but to ensure they have powerful protectors available when conflict inevitably arrives. Their despotic government concentrates power in the hands of the most cunning pack leader, who directs the web of alliances from the top.
 
@@ -445,13 +449,15 @@ Jintus inhabit caves and other natural or intelligently made shelters on Ice pla
 
 # Keskudons [TIER A]
 
-Weapon Preference: Torpedoes and Bombardment
+<img width="1553" alt="Keskudon" src="https://github.com/user-attachments/assets/2fe0872a-9639-414b-bf98-1ef7a79e8ef0" />
 
-Government: Way of Darkness (preferred)
+**Weapon Preference:** Torpedoes and Bombardment
 
-Summary: Ancient evil race claiming ownership of the entire galaxy. Fissile Exploitation Reactor, planetary bombardment and enslavement. Extremely aggressive, no allies, slaver culture.
+**Government:** Way of Darkness (preferred)
 
-Lore: The Keskudons are a very old race, from when the galaxy was a far hotter place to exist. Dark-skinned reptiles of average height, their outer skin is almost as tough as stone. They believe this galaxy is theirs by right, claiming to be the first race to have ventured into the stars and to have once settled across the entire galaxy. They will not reveal why they appear to be only now re-emerging. Keskudons see all other races as trespassing, claiming rights to every system in the galaxy.
+**Summary:** Ancient evil race claiming ownership of the entire galaxy. Fissile Exploitation Reactor, planetary bombardment and enslavement. Extremely aggressive, no allies, slaver culture.
+
+**Lore:** The Keskudons are a very old race, from when the galaxy was a far hotter place to exist. Dark-skinned reptiles of average height, their outer skin is almost as tough as stone. They believe this galaxy is theirs by right, claiming to be the first race to have ventured into the stars and to have once settled across the entire galaxy. They will not reveal why they appear to be only now re-emerging. Keskudons see all other races as trespassing, claiming rights to every system in the galaxy.
 
 Intelligent and very aggressive, the Keskudons cannot be trusted. To them, all other life is considered an infection to be cleansed. Their society is a system of absolute authority centered on the projection of power and the subjugation of lesser species.
 
@@ -469,13 +475,15 @@ Keskudons prefer hotter climates. Without a relatively high amount of ambient en
 
 # Ketarov [TIER C]
 
-Weapon Preference: Graviton Beams and Area Weapons
+<img width="1553" alt="Ketarov" src="https://github.com/user-attachments/assets/6ca0bb9b-c49a-4174-8915-402f3cab87ee" />
 
-Government: Corporate Nationalism
+**Weapon Preference:** Graviton Beams and Area Weapons
 
-Summary: Intelligent, paranoid espionage masters. Ketarov Krusher gravity weapon, Corporate Nationalism government. Moderate war willingness, high espionage investment, suspicious of all races.
+**Government:** Corporate Nationalism
 
-Lore: The Ketarov are small-sized bipedal mammalian race with short white fur. They are very intelligent and love intrigue and deception. Instead of engaging in open conflict with their enemies, they prefer to use espionage and sabotage to exploit their weaknesses. They are often suspicious that others are working to undermine them. This natural paranoia reinforces their inclination toward spying and espionage.
+**Summary:** Intelligent, paranoid espionage masters. Ketarov Krusher gravity weapon, Corporate Nationalism government. Moderate war willingness, high espionage investment, suspicious of all races.
+
+**Lore:** The Ketarov are small-sized bipedal mammalian race with short white fur. They are very intelligent and love intrigue and deception. Instead of engaging in open conflict with their enemies, they prefer to use espionage and sabotage to exploit their weaknesses. They are often suspicious that others are working to undermine them. This natural paranoia reinforces their inclination toward spying and espionage.
 
 However, it can also lead to misunderstandings, as they constantly question the intentions of even their friends. For these reasons, Ketarov are often unreliable allies — ironically, they are untrustworthy because they do not trust others. Their Corporate Nationalism government channels this suspicious nature through powerful intelligence-gathering corporations that compete for state contracts.
 
@@ -491,13 +499,15 @@ Ketarov are usually found in large communities dwelling on the open plains of Co
 
 # Khemal [TIER C]
 
-Weapon Preference: Torpedoes and Assault Pods
+<img width="1553" alt="Khemal" src="https://github.com/user-attachments/assets/ca297e5e-664c-476e-ba3a-784ca9e4d02e" />
 
-Government: No preference (random)
+**Weapon Preference:** Torpedoes and Assault Pods
 
-Summary: Short-lived biological counterpart to the Akhemal machines. Passionate artists who treat war as self-expression. Boarding-focused torpedo ships, eternal vendetta against the Akhemal.
+**Government:** No preference (random)
 
-Lore: The eternal conflict between the Khemal and anti-Khemal, known as the Akhemal, is a cautionary tale of hubris and technological folly. At a certain point in the Khemal's species development, the ability to digitally transfer consciousness was discovered. Many Khemal jumped at the chance for strength and immortality in advanced machine bodies, leaving their frail, short-lived biological bodies behind.
+**Summary:** Short-lived biological counterpart to the Akhemal machines. Passionate artists who treat war as self-expression. Boarding-focused torpedo ships, eternal vendetta against the Akhemal.
+
+**Lore:** The eternal conflict between the Khemal and anti-Khemal, known as the Akhemal, is a cautionary tale of hubris and technological folly. At a certain point in the Khemal's species development, the ability to digitally transfer consciousness was discovered. Many Khemal jumped at the chance for strength and immortality in advanced machine bodies, leaving their frail, short-lived biological bodies behind.
 
 While both sides declare the other the aggressors, both the Khemal and Akhemal are absolutely dedicated to the eradication of the other — now as a matter of vengeance and grievance, if not survival. The biological Khemal who refused the transfer remain a passionate, creative species who channel their intensity into everything they do.
 
@@ -513,13 +523,15 @@ The Khemal inhabit Continental planets, building vibrant communities where art g
 
 # Kiadian [TIER B]
 
-Weapon Preference: Torpedoes
+<img width="1553" alt="Kiadian" src="https://github.com/user-attachments/assets/0b6a4f8d-3791-4247-b23f-be5dfb640d26" />
 
-Government: Republic (preferred)
+**Weapon Preference:** Torpedoes
 
-Summary: Genius strategists with legendary honor code. Exclusive ShadowGhost ECM technology, enhanced countermeasures across all ships. Will never break a treaty. Cautious but tenacious.
+**Government:** Republic (preferred)
 
-Lore: The Kiadian are a highly intelligent humanoid race with a long neck and expanded cranium. They are shrewd and sensible, carefully evaluating and planning for potential repercussions from any course of action they undertake. They also make some of the most loyal allies known. Their preference for republican governance reflects their belief in distributed authority and thoughtful deliberation over impulsive action.
+**Summary:** Genius strategists with legendary honor code. Exclusive ShadowGhost ECM technology, enhanced countermeasures across all ships. Will never break a treaty. Cautious but tenacious.
+
+**Lore:** The Kiadian are a highly intelligent humanoid race with a long neck and expanded cranium. They are shrewd and sensible, carefully evaluating and planning for potential repercussions from any course of action they undertake. They also make some of the most loyal allies known. Their preference for republican governance reflects their belief in distributed authority and thoughtful deliberation over impulsive action.
 
 Kiadian are deep thinkers with an absorbing culture of profound subtlety. They love to ponder the abstract complexities of advanced mathematics. They are also a very practical people, applying their sharp intellect to developing sophisticated technology. Their research investment is higher than average, and they bring a careful, systematic approach to scientific advancement.
 
@@ -535,13 +547,15 @@ The typical habitats of the Kiadian are the mountains and low plains of Continen
 
 # Lemeresh [TIER A]
 
-Weapon Preference: Phasers
+<img width="1553" alt="Lemeresh" src="https://github.com/user-attachments/assets/b177cfab-b222-4f70-b4ab-c8d0efbee14c" />
 
-Government: Monarchy (preferred)
+**Weapon Preference:** Phasers
 
-Summary: Mysterious, powerful ocean ancients feared by the galaxy. Crystalline Armor, phaser and ion weapons. Insular monarchy that protects its leader at all costs. Enhanced research and stability.
+**Government:** Monarchy (preferred)
 
-Lore: The Lemeresh are almost ethereal in appearance. They are large, water-based life forms that inhabit the deepest oceans of a planet. Under the water, they build leviathan-like ships with extremely powerful weaponry. Little is known about the Lemeresh outside of their appearance and observing their underwater ships. They are insular and secretive, a race of very few words that does not share any information about themselves with others.
+**Summary:** Mysterious, powerful ocean ancients feared by the galaxy. Crystalline Armor, phaser and ion weapons. Insular monarchy that protects its leader at all costs. Enhanced research and stability.
+
+**Lore:** The Lemeresh are almost ethereal in appearance. They are large, water-based life forms that inhabit the deepest oceans of a planet. Under the water, they build leviathan-like ships with extremely powerful weaponry. Little is known about the Lemeresh outside of their appearance and observing their underwater ships. They are insular and secretive, a race of very few words that does not share any information about themselves with others.
 
 Most races fear that if the Lemeresh are able to somehow convert the full array of their aquatic-based technology to the vastness of space, they will be unequaled in power. This fear is not unfounded — the Lemeresh possess enhanced research capabilities and a satisfaction modifier that keeps their colonies stable and productive, suggesting a civilization of considerable sophistication beneath their secretive exterior.
 
@@ -557,13 +571,15 @@ The Lemeresh dwell in the deepest oceans of Ocean planets, their vast underwater
 
 # Mechanoid [TIER S]
 
-Weapon Preference: Beams
+<img width="1142" alt="Mechanoid" src="https://github.com/user-attachments/assets/401d6467-8c46-4854-9157-96e00ee61678" />
 
-Government: Way of the Ancients (preferred)
+**Weapon Preference:** Beams
 
-Summary: Enigmatic machine guardians of the planet Utopia. Pure logic beings inside computer networks, assisted by Helpernoids. Reclusive, non-expansionist, incredibly powerful beam weapons.
+**Government:** Way of the Ancients (preferred)
 
-Lore: The Mechanoid are a very strange race — they exist as pure logic, living inside computer networks. They have no physical form, but they can project their presence on holographic displays or video screens. They are assisted by small robots called Helpernoids, who build and maintain all of the machinery for the Mechanoid civilization.
+**Summary:** Enigmatic machine guardians of the planet Utopia. Pure logic beings inside computer networks, assisted by Helpernoids. Reclusive, non-expansionist, incredibly powerful beam weapons.
+
+**Lore:** The Mechanoid are a very strange race — they exist as pure logic, living inside computer networks. They have no physical form, but they can project their presence on holographic displays or video screens. They are assisted by small robots called Helpernoids, who build and maintain all of the machinery for the Mechanoid civilization.
 
 No one seems to know where the Mechanoid came from, though many theorize them to be the product of an extremely advanced, but now vanished, parent civilization. Not even the Zenox or the Quameno can give real clues to the Mechanoid origins, though both have devoted considerable research to the mystery.
 
@@ -577,13 +593,15 @@ They show no interest in trade, tourism, exploration, alliances, or any other fo
 
 # Mortalen [TIER B]
 
-Weapon Preference: Missiles and Fighters
+<img width="1553" alt="Mortalen" src="https://github.com/user-attachments/assets/b43a47a9-857b-42a7-bb0a-74571c518984" />
 
-Government: Warrior Meritocracy (unique, preferred)
+**Weapon Preference:** Missiles and Fighters
 
-Summary: Undisputed best ground fighters in the galaxy. Swift Vector engines, carrier-capable missile ships. Honor-based warrior culture, never retreat, fight to the death.
+**Government:** Warrior Meritocracy (unique, preferred)
 
-Lore: The Mortalen are a fierce half-mammal, half-reptile race. They have extremely fast reflexes, an ability that can surprise those unfamiliar with them. They are easily provoked by the slightest insult and will pursue an enemy relentlessly until they get vengeance. Mortalen are excellent warriors — a pursuit they spend much time perfecting.
+**Summary:** Undisputed best ground fighters in the galaxy. Swift Vector engines, carrier-capable missile ships. Honor-based warrior culture, never retreat, fight to the death.
+
+**Lore:** The Mortalen are a fierce half-mammal, half-reptile race. They have extremely fast reflexes, an ability that can surprise those unfamiliar with them. They are easily provoked by the slightest insult and will pursue an enemy relentlessly until they get vengeance. Mortalen are excellent warriors — a pursuit they spend much time perfecting.
 
 Their warrior code is highly developed. Mortalen consider defeating an enemy in battle as the highest possible achievement. They are widely recognized as almost certainly the best fighters in the galaxy. Their unique Warrior Meritocracy government ensures that leadership is earned through martial achievement, not inherited or purchased.
 
@@ -601,13 +619,15 @@ Mortalen are normally found living in simple block dwellings in the scrub-covere
 
 # Napoar [TIER C]
 
-Weapon Preference: Missiles and Fighters
+<img width="1553" alt="Napoar" src="https://github.com/user-attachments/assets/0758ca75-664c-401f-a66c-2ad8cc96f3d2" />
 
-Government: Technocracy (unique, preferred)
+**Weapon Preference:** Missiles and Fighters
 
-Summary: Peaceful cybernetic humanoids who seek galactic coexistence. Napoar Solar Cell energy tech, carrier-capable missile ships. Very low war willingness, scavenger pirate archetype.
+**Government:** Technocracy (unique, preferred)
 
-Lore: The Napoar were long ago a race of humanoid aliens, then aggressive, self-seeking, and plagued by constant infighting. In what they refer to as their Awakening, their scientists foresaw a fluctuation in their home star that would render their homeworld uninhabitable.
+**Summary:** Peaceful cybernetic humanoids who seek galactic coexistence. Napoar Solar Cell energy tech, carrier-capable missile ships. Very low war willingness, scavenger pirate archetype.
+
+**Lore:** The Napoar were long ago a race of humanoid aliens, then aggressive, self-seeking, and plagued by constant infighting. In what they refer to as their Awakening, their scientists foresaw a fluctuation in their home star that would render their homeworld uninhabitable.
 
 This crisis unified the Napoar like never before in their history. They quickly advanced their technology to ascend their consciousness into much more durable cybernetic bodies. The transference fundamentally changed the Napoar, causing them to lose their aggressive tendencies entirely. Their Technocracy government reflects their transformation — a society governed by scientific consensus and rational deliberation rather than passion or ambition.
 
@@ -625,13 +645,15 @@ The Napoar inhabit Volcanic planets, where the geological energy sources complem
 
 # Naxxilian [TIER C]
 
-Weapon Preference: Phasers and Assault Pods
+<img width="1553" alt="Naxxilian" src="https://github.com/user-attachments/assets/95297049-244c-43cb-b6f0-e16f2d31a345" />
 
-Government: No preference (random)
+**Weapon Preference:** Phasers and Assault Pods
 
-Summary: Towering draconic reptiles with devastating boarding capability. Heavy phaser firepower, aggressive expansion, high subjugation priority. Loyal once befriended.
+**Government:** No preference (random)
 
-Lore: The Naxxilian are large, fearsome reptiles with prominent horns and bony skulls. They are somewhat draconic in appearance, and their immensely powerful forearms equip them well for hand-to-hand combat. They are highly aggressive but can be quite loyal allies if befriended. Naxxilians tend to be extremely cautious initially, though they can be quite friendly once they become familiar with others.
+**Summary:** Towering draconic reptiles with devastating boarding capability. Heavy phaser firepower, aggressive expansion, high subjugation priority. Loyal once befriended.
+
+**Lore:** The Naxxilian are large, fearsome reptiles with prominent horns and bony skulls. They are somewhat draconic in appearance, and their immensely powerful forearms equip them well for hand-to-hand combat. They are highly aggressive but can be quite loyal allies if befriended. Naxxilians tend to be extremely cautious initially, though they can be quite friendly once they become familiar with others.
 
 Naxxilians are fanatically devoted to a competitive sport they call Todash. Todash is a game played with two small rocks, where the object is to get both rocks into the opposing team's goal area simultaneously. A point is scored when this happens, and the first team to reach ten points wins the game. There are no strict rules about how you can tackle a player carrying one of the rocks, so the game can sometimes become rather brutal.
 
@@ -647,13 +669,15 @@ Many Naxxilians live in small tribal encampments, though they also have highly d
 
 # Ortain [TIER C]
 
-Weapon Preference: Railguns and Ion weapons
+<img width="1553" alt="Ortain" src="https://github.com/user-attachments/assets/788f6348-497a-4555-b601-9929f9e2a898" />
 
-Government: Military Dictatorship (preferred)
+**Weapon Preference:** Railguns and Ion weapons
 
-Summary: Machine race created by extinct biologicals. Compact Troop Compartments, paranoid and combative AI. Railgun and ion specialists, subjugation-focused military doctrine.
+**Government:** Military Dictatorship (preferred)
 
-Lore: The race originally called Ortain were a small grey-skinned reptilian race. They created machines in their own image specifically to perform jobs that an Ortain could not do as efficiently, particularly war. The machines were built with complex AI and eventually were regarded as full members of the Ortain race, sharing most of the same laws and holding positions of power where they were suited.
+**Summary:** Machine race created by extinct biologicals. Compact Troop Compartments, paranoid and combative AI. Railgun and ion specialists, subjugation-focused military doctrine.
+
+**Lore:** The race originally called Ortain were a small grey-skinned reptilian race. They created machines in their own image specifically to perform jobs that an Ortain could not do as efficiently, particularly war. The machines were built with complex AI and eventually were regarded as full members of the Ortain race, sharing most of the same laws and holding positions of power where they were suited.
 
 Some event not described by history saw the biological Ortain wiped out as a species. However, the AI created by the Ortain lived on and filled the gaps in the power structure left by the death of their biological counterparts. The machine Ortain now carry forward the legacy of their creators, though their interpretation of that legacy is heavily filtered through their original military programming.
 
@@ -671,13 +695,15 @@ The machine Ortain inhabit Sandy Desert planets, building functional military in
 
 # Paratis [TIER C]
 
-Weapon Preference: Missiles
+<img width="1553" alt="Paratis" src="https://github.com/user-attachments/assets/c34e2d8c-04fc-4628-987b-31ceb6277329" />
 
-Government: Arena Republic (unique, preferred)
+**Weapon Preference:** Missiles
 
-Summary: Competitive insectoid schemers governed by The Game. Hammerhead missile specialists, untrustworthy treaty partners. Arena Republic government with formalized political competition.
+**Government:** Arena Republic (unique, preferred)
 
-Lore: The Paratis are a human-sized insectoid aquatic species. They are very passive in outward nature. Even amongst themselves, they live mostly in isolation, coming together begrudgingly to cooperate to achieve similar goals. Still, Paratis are not trustworthy despite their seemingly placid exterior — they spend large amounts of time plotting their own advancement at the expense of others.
+**Summary:** Competitive insectoid schemers governed by The Game. Hammerhead missile specialists, untrustworthy treaty partners. Arena Republic government with formalized political competition.
+
+**Lore:** The Paratis are a human-sized insectoid aquatic species. They are very passive in outward nature. Even amongst themselves, they live mostly in isolation, coming together begrudgingly to cooperate to achieve similar goals. Still, Paratis are not trustworthy despite their seemingly placid exterior — they spend large amounts of time plotting their own advancement at the expense of others.
 
 Their deep knowledge of missile weaponry has culminated in the development of the Paratis Hammerhead, a missile system that is remarkably quick yet yields a surprisingly large payload. The range of this weapon system is limited, but the raw firepower makes up for this limitation.
 
@@ -695,13 +721,15 @@ The Paratis inhabit Marshy Swamp planets, building isolated enclaves where each 
 
 # Phaerax [TIER C]
 
-Weapon Preference: Beams and Assault Pods
+<img width="1553" alt="Phaerax" src="https://github.com/user-attachments/assets/31cef9c8-f7a0-42ac-9296-13ae878ca4cd" />
 
-Government: Military Dictatorship (preferred)
+**Weapon Preference:** Beams and Assault Pods
 
-Summary: Tall insectoid warriors with natural microwave weapons. Beam and boarding specialists, heavy assault pod loadouts. High war willingness, military culture, unreliable allies.
+**Government:** Military Dictatorship (preferred)
 
-Lore: The Phaerax are tall, slender insectoid creatures with a sandy-colored exoskeleton. They resemble the various flora on their home planet Phaeros and have a curious way of moving which emulates the various plants under different weather conditions. On their home planet, the Phaerax evolved to camouflage themselves from the many giant predators. The giant Draxis Lizards were the biggest threat to the Phaerax and other similar-sized insects. The Draxis only exist in zoos now, hunted to extinction in the wild.
+**Summary:** Tall insectoid warriors with natural microwave weapons. Beam and boarding specialists, heavy assault pod loadouts. High war willingness, military culture, unreliable allies.
+
+**Lore:** The Phaerax are tall, slender insectoid creatures with a sandy-colored exoskeleton. They resemble the various flora on their home planet Phaeros and have a curious way of moving which emulates the various plants under different weather conditions. On their home planet, the Phaerax evolved to camouflage themselves from the many giant predators. The giant Draxis Lizards were the biggest threat to the Phaerax and other similar-sized insects. The Draxis only exist in zoos now, hunted to extinction in the wild.
 
 The Phaerax have developed the ability to transmit microwaves with their own bodies to cook their food and to kill. Exceptional warriors, the Phaerax are deadly in close quarters. This natural offensive capability has shaped their military technology, which emphasizes beam weapons for ranged engagement and heavy assault pod loadouts for boarding enemy ships. Their capital ships carry five assault pods — among the highest of any race — alongside powerful beam batteries and bombardment weapons.
 
@@ -715,13 +743,15 @@ Phaerax society lives in elaborate glass tunnels under the sand, having become m
 
 # Quameno [TIER B]
 
-Weapon Preference: Graviton Beams and Area Weapons
+<img width="1553" alt="Quameno" src="https://github.com/user-attachments/assets/5d594041-d5c0-4dd2-95cd-b38dfdde2402" />
 
-Government: Technocracy (preferred)
+**Weapon Preference:** Graviton Beams and Area Weapons
 
-Summary: Galaxy's most brilliant scientists. NovaCore reactor technology. Peaceful, fragile, graviton beam specialists. Research-obsessed Technocracy.
+**Government:** Technocracy (preferred)
 
-Lore: The Quameno are a highly intelligent amphibious race. They are tall and graceful. Their large eyes are set on the side of their heads, giving them excellent peripheral vision with a range of nearly three hundred and sixty degrees. The Quameno are very peaceful and prefer to keep to themselves, typically choosing to live in isolation from other races and staying out of the mainstream of galactic activity.
+**Summary:** Galaxy's most brilliant scientists. NovaCore reactor technology. Peaceful, fragile, graviton beam specialists. Research-obsessed Technocracy.
+
+**Lore:** The Quameno are a highly intelligent amphibious race. They are tall and graceful. Their large eyes are set on the side of their heads, giving them excellent peripheral vision with a range of nearly three hundred and sixty degrees. The Quameno are very peaceful and prefer to keep to themselves, typically choosing to live in isolation from other races and staying out of the mainstream of galactic activity.
 
 They enjoy difficult mental challenges such as solving puzzles or deciphering unknown inscriptions. This natural inclination also makes them gifted linguists — they can master new languages within a few days. They also love to experiment with exotic scientific principles, and in the process they often produce potent technology. Their research bonus is the highest of any race in the galaxy, and their Technocracy government ensures that scientific achievement is the primary path to political influence.
 
@@ -739,13 +769,15 @@ Quameno communities typically live in semi-submerged, high-tech biodomes in the 
 
 # Riktoh [TIER C]
 
-Weapon Preference: Missiles
+<img width="1553" alt="Riktoh" src="https://github.com/user-attachments/assets/88811db3-c87c-4f06-a8f4-8ccd501ba465" />
 
-Government: Mercantile Guild (unique, preferred)
+**Weapon Preference:** Missiles
 
-Summary: Wealth-obsessed canines who pioneer hyper-deny technology. Pure missile specialists, high trade priority. Space Denial 5000S hyperdrive disruption system. Dependable friends, fierce rivals.
+**Government:** Mercantile Guild (unique, preferred)
 
-Lore: The Riktoh are an average-sized canine species. For the Riktoh, their greatest importance is wealth — they are always looking for a way to get rich quickly and go to great risks to do so. Despite this desire, they generally do not consider taking riches from another being an option, being a mostly law-abiding race. Conversations with a Riktoh generally concentrate on what belongings they have, how big their homes are, and other displays of wealth.
+**Summary:** Wealth-obsessed canines who pioneer hyper-deny technology. Pure missile specialists, high trade priority. Space Denial 5000S hyperdrive disruption system. Dependable friends, fierce rivals.
+
+**Lore:** The Riktoh are an average-sized canine species. For the Riktoh, their greatest importance is wealth — they are always looking for a way to get rich quickly and go to great risks to do so. Despite this desire, they generally do not consider taking riches from another being an option, being a mostly law-abiding race. Conversations with a Riktoh generally concentrate on what belongings they have, how big their homes are, and other displays of wealth.
 
 For many Riktoh, the dawn of the space age signaled immense opportunity to become extremely rich. Early years as a spacefaring race saw large numbers of Riktoh launching themselves into the unknown in ill-equipped spacecraft, all for the opportunity to be one of the first to find riches beyond their world. Their Mercantile Guild government channels this wealth-seeking energy into organized commerce.
 
@@ -763,13 +795,15 @@ The Riktoh inhabit Sandy Desert planets, where their small communities sprawl ac
 
 # Securan [TIER D]
 
-Weapon Preference: Torpedoes and Fighters
+<img width="1553" alt="Securan" src="https://github.com/user-attachments/assets/c19f1b07-0cec-4295-9341-d114ab502377" />
 
-Government: Utopian Paradise (preferred)
+**Weapon Preference:** Torpedoes and Fighters
 
-Summary: Hospitality-focused performing artists with high reproduction. Tourism specialists, low war willingness. Utopian Paradise government makes them vulnerable to military pressure.
+**Government:** Utopian Paradise (preferred)
 
-Lore: The Securan are a strikingly attractive, blue- and green-skinned humanoid race. They are friendly and also very loyal allies. Securan have a high reproduction rate, and thus their populations can grow quite rapidly, making them one of the faster-expanding races in the galaxy despite their limited martial capabilities.
+**Summary:** Hospitality-focused performing artists with high reproduction. Tourism specialists, low war willingness. Utopian Paradise government makes them vulnerable to military pressure.
+
+**Lore:** The Securan are a strikingly attractive, blue- and green-skinned humanoid race. They are friendly and also very loyal allies. Securan have a high reproduction rate, and thus their populations can grow quite rapidly, making them one of the faster-expanding races in the galaxy despite their limited martial capabilities.
 
 They excel at performance art, especially singing and dancing. They are also expert musicians and composers. Securan have a highly developed theater tradition, with plays packed with drama and suspense. Securan actors and actresses are in high demand all over the galaxy, filling leading roles in dramatic productions. Large Securan drama companies traverse the galaxy to perform in various locations, generating cultural influence far beyond what their military strength would suggest.
 
@@ -785,13 +819,15 @@ Securan inhabit the vast open plains of Sandy Desert planets, where they build c
 
 # Shakturi [TIER S]
 
-Weapon Preference: Torpedoes and Missiles
+<img width="1142" alt="Shakturi" src="https://github.com/user-attachments/assets/ec0998f8-7354-4b58-8c07-b9b7c6ddf940" />
 
-Government: Way of Darkness (preferred)
+**Weapon Preference:** Torpedoes and Missiles
 
-Summary: Extragalactic invasion force and the galaxy's main antagonist. Devastating torpedo and missile armaments, planetary destruction capability, exterminate all conquered populations.
+**Government:** Way of Darkness (preferred)
 
-Lore: The Shakturi are an extinct race of insectoid aliens that are said to have inhabited the galaxy long ago. Many ancient myths and legends recount the Shakturi as fearsome invaders from another galaxy far away. They were cunning and merciless aggressors who successfully conquered most of the galaxy. But when they were on the verge of total victory, they suddenly vanished without trace.
+**Summary:** Extragalactic invasion force and the galaxy's main antagonist. Devastating torpedo and missile armaments, planetary destruction capability, exterminate all conquered populations.
+
+**Lore:** The Shakturi are an extinct race of insectoid aliens that are said to have inhabited the galaxy long ago. Many ancient myths and legends recount the Shakturi as fearsome invaders from another galaxy far away. They were cunning and merciless aggressors who successfully conquered most of the galaxy. But when they were on the verge of total victory, they suddenly vanished without trace.
 
 At least, that is what the ancient stories say. Others claim that the Shakturi never really existed, but are instead an invention used to slander all insectoid races as cruel and evil. The Zenox, however, maintain detailed historical records that support the existence of the Shakturi, and some of their most controversial stories assert that the insectoid races once betrayed the rest of the galaxy to these extragalactic invaders.
 
@@ -809,13 +845,15 @@ The Shakturi inhabit Sandy Desert planets, though their true homeworld lies in a
 
 # Shandar [TIER D]
 
-Weapon Preference: Fighters and Missiles
+<img width="1553" alt="Shandar" src="https://github.com/user-attachments/assets/4ef2d307-2b9f-4f2f-b1bb-9f1a68e01051" />
 
-Government: Utopian Paradise (preferred)
+**Weapon Preference:** Fighters and Missiles
 
-Summary: Laid-back volcanic reptiles with centuries-long lifespans. Expert lava construction, quick spaceyards. Low war willingness and exploration, prefer simple pleasures and gemstone mining.
+**Government:** Utopian Paradise (preferred)
 
-Lore: The Shandar are an easy-going reptilian race with white, scaly skin. They reside exclusively near volcanic steam vents on Volcanic planets. They love heat and warmth, and especially enjoy lounging for hours on end in geothermal hot-pools. Their Utopian Paradise government reflects their relaxed, pleasure-seeking culture, though it leaves them vulnerable to military pressure from more aggressive civilizations.
+**Summary:** Laid-back volcanic reptiles with centuries-long lifespans. Expert lava construction, quick spaceyards. Low war willingness and exploration, prefer simple pleasures and gemstone mining.
+
+**Lore:** The Shandar are an easy-going reptilian race with white, scaly skin. They reside exclusively near volcanic steam vents on Volcanic planets. They love heat and warmth, and especially enjoy lounging for hours on end in geothermal hot-pools. Their Utopian Paradise government reflects their relaxed, pleasure-seeking culture, though it leaves them vulnerable to military pressure from more aggressive civilizations.
 
 Shandar lifespans are measured in centuries, with some even reaching one thousand years of age. They are usually quite laid back and unconcerned with worry or planning. Shandar focus on enjoying simple pleasures and living for the moment. This extraordinary longevity gives them a perspective that other races find difficult to understand — conflicts that seem urgent to a species with fifty-year lifespans barely register for beings who have watched mountains form.
 
@@ -831,13 +869,15 @@ The Shandar build their communities exclusively on Volcanic planets, clustering 
 
 # Sluken [TIER B]
 
-Weapon Preference: Beams and Bombardment
+<img width="1553" alt="Sluken" src="https://github.com/user-attachments/assets/b8672c1e-b1f0-44b9-b9b1-1ee5d8550293" />
 
-Government: Hive Mind (preferred)
+**Weapon Preference:** Beams and Bombardment
 
-Summary: Dangerous insectoid relatives of the Boskara. StarBurner engines, beam and bombardment weapons with ion support. Aggressive, intelligent, macabre death-reverence culture.
+**Government:** Hive Mind (preferred)
 
-Lore: The Sluken are a short insectoid race with thick brown exoskeleton covering. They have many small forearms enabling them to perform multiple actions simultaneously. Sluken are very aggressive and intelligent — a dangerous combination. A central theme in their customs involves a macabre reverence of death, treating the end of life as a sacred transition to be studied and honored.
+**Summary:** Dangerous insectoid relatives of the Boskara. StarBurner engines, beam and bombardment weapons with ion support. Aggressive, intelligent, macabre death-reverence culture.
+
+**Lore:** The Sluken are a short insectoid race with thick brown exoskeleton covering. They have many small forearms enabling them to perform multiple actions simultaneously. Sluken are very aggressive and intelligent — a dangerous combination. A central theme in their customs involves a macabre reverence of death, treating the end of life as a sacred transition to be studied and honored.
 
 Sluken have the bizarre and gruesome ability to incorporate into their own bodies the biological appendages and organs from other alien races. Thus some Sluken have additional limbs, eyes, or other body parts grafted onto their exoskeletons. Some other alien races allege that Sluken are in fact genetically modified creatures, designed as an ultimate warrior race. But the Sluken themselves denounce such claims as outrageous slander. Their Hive Mind government coordinates their collective consciousness, though with more individual agency than the closely related Boskara.
 
@@ -855,13 +895,15 @@ Sluken are found in dry temperate regions of Continental and Marshy Swamp planet
 
 # Tairoshan [TIER C]
 
-Weapon Preference: Torpedoes and Fighters
+<img width="1553" alt="Tairoshan" src="https://github.com/user-attachments/assets/3d0c8157-765d-42dd-9f69-34605b746b5b" />
 
-Government: Republic (preferred)
+**Weapon Preference:** Torpedoes and Fighters
 
-Summary: Hardy, naive amphibians with twelve-year metamorphosis cycles. Rad Coupler docking technology, carrier-capable torpedo ships. Extremely friendly diplomats, generous gift-givers.
+**Government:** Republic (preferred)
 
-Lore: The Tairoshan are a very hardy, relatively short amphibian species. They developed on a home world that harbors frequent large climate shifts because of its two large moons. Tairoshans are not very intelligent but are extremely optimistic and naive creatures. Most life on their homeworld Roshar evolved to support other life because of such adverse conditions, which has made Tairoshans extremely unequipped to deal with the galactic community because they judge everyone by their own standards, finding it hard to imagine other races treating them badly despite past experience.
+**Summary:** Hardy, naive amphibians with twelve-year metamorphosis cycles. Rad Coupler docking technology, carrier-capable torpedo ships. Extremely friendly diplomats, generous gift-givers.
+
+**Lore:** The Tairoshan are a very hardy, relatively short amphibian species. They developed on a home world that harbors frequent large climate shifts because of its two large moons. Tairoshans are not very intelligent but are extremely optimistic and naive creatures. Most life on their homeworld Roshar evolved to support other life because of such adverse conditions, which has made Tairoshans extremely unequipped to deal with the galactic community because they judge everyone by their own standards, finding it hard to imagine other races treating them badly despite past experience.
 
 Because of their nature, they are a very likeable race and other races love to trade with Tairoshans, often taking advantage of them. This vulnerability is offset by their genuine warmth — the Tairoshan are among the most dedicated diplomats in the galaxy, with the highest alliance priority and most generous diplomatic gift-giving of any race. Their Republic government channels this cooperative spirit into consensus-based governance.
 
@@ -879,13 +921,15 @@ Tairoshans usually stick together in large communities, able to easily colonize 
 
 # Tarapin [TIER C]
 
-Weapon Preference: Missiles and Fighters
+<img width="1553" alt="Tarapin" src="https://github.com/user-attachments/assets/1294c130-3f8c-45f8-ac2c-86e9c4f5b131" />
 
-Government: Democracy (preferred)
+**Weapon Preference:** Missiles and Fighters
 
-Summary: Long-lived former slaves of the Keskudons, freed by their masters' mysterious decline. Familial clan culture, missile and fighter ships. Scavenger pirate archetype.
+**Government:** Democracy (preferred)
 
-Lore: The Tarapin are a medium-sized amphibian with a mix of blue and orange skin. They used to exist only as slaves to the Keskudon race, long ago conquered by them. At the same point in history that the Keskudons were inexplicably reduced to a very small part of the galaxy, the Tarapin broke free from their bondage. This history of liberation shapes everything about Tarapin culture — they value freedom above all else and have gravitated toward democratic governance.
+**Summary:** Long-lived former slaves of the Keskudons, freed by their masters' mysterious decline. Familial clan culture, missile and fighter ships. Scavenger pirate archetype.
+
+**Lore:** The Tarapin are a medium-sized amphibian with a mix of blue and orange skin. They used to exist only as slaves to the Keskudon race, long ago conquered by them. At the same point in history that the Keskudons were inexplicably reduced to a very small part of the galaxy, the Tarapin broke free from their bondage. This history of liberation shapes everything about Tarapin culture — they value freedom above all else and have gravitated toward democratic governance.
 
 Biologically, the Tarapin cease to age for decades at a time — so long that it is rare for a Tarapin to die of old age. It is a notable event amongst Tarapins when one does. Because of this longevity, many Tarapin are surviving former slaves, still holding the marks of their slavery on their skin. These living reminders ensure that the horror of Keskudon bondage is never forgotten and that the Tarapin remain vigilant against any return of their former masters.
 
@@ -901,13 +945,15 @@ The Tarapin inhabit Marshy Swamp planets, where their amphibious nature allows t
 
 # Teekan [TIER D]
 
-Weapon Preference: Missiles
+<img width="1553" alt="Teekan" src="https://github.com/user-attachments/assets/edcd7898-4427-43ad-8c2a-1bd32505d7df" />
 
-Government: Mercantile Guild (preferred)
+**Weapon Preference:** Missiles
 
-Summary: Small, smelly rodent traders and junk collectors. Born merchants with excellent mining capabilities. Missile weapons with ion support, semi-nomadic desert culture.
+**Government:** Mercantile Guild (preferred)
 
-Lore: The Teekan are a small, furry, rodent-like race with three eyes. They see no value in washing regularly and thus tend to smell — a trait that other races find challenging in close diplomatic negotiations. They take special interest in hoarding all kinds of mechanical junk, disassembling and repairing items they collect. Teekan have very little technology that is truly original, but they can occasionally progress to the point of being spacefaring through sheer persistence and clever adaptation.
+**Summary:** Small, smelly rodent traders and junk collectors. Born merchants with excellent mining capabilities. Missile weapons with ion support, semi-nomadic desert culture.
+
+**Lore:** The Teekan are a small, furry, rodent-like race with three eyes. They see no value in washing regularly and thus tend to smell — a trait that other races find challenging in close diplomatic negotiations. They take special interest in hoarding all kinds of mechanical junk, disassembling and repairing items they collect. Teekan have very little technology that is truly original, but they can occasionally progress to the point of being spacefaring through sheer persistence and clever adaptation.
 
 Teekan are born traders, profitably selling their wares far and wide. Their Mercantile Guild government channels this natural commercial instinct into organized trade networks that span entire sectors. They are also excellent miners, rapidly exploiting any natural resources they discover. Their combination of trading skill and mining efficiency makes them economically productive despite their limited technological innovation.
 
@@ -925,13 +971,15 @@ Teekan inhabit the vast desert wastelands of Sandy Desert planets, where their c
 
 # Ugnari [TIER C]
 
-Weapon Preference: Phasers
+<img width="1553" alt="Ugnari" src="https://github.com/user-attachments/assets/d5e60788-a9cf-46fc-b017-e78327dc95d5" />
 
-Government: Mercantile Guild (preferred)
+**Weapon Preference:** Phasers
 
-Summary: Wrinkly rodent gamblers and tinkerers. Raptor Combat Targeting system, phaser specialists. Devious businesspeople who admire trickery.
+**Government:** Mercantile Guild (preferred)
 
-Lore: The Ugnari are short, wrinkly rodents. Though not especially gifted with technology, they are fascinated by machinery and electronics and spend much time diligently studying and experimenting with them. This fascination often leads Ugnari to invent interesting alternative technology by combining unrelated components together to form new equipment with improved capabilities.
+**Summary:** Wrinkly rodent gamblers and tinkerers. Raptor Combat Targeting system, phaser specialists. Devious businesspeople who admire trickery.
+
+**Lore:** The Ugnari are short, wrinkly rodents. Though not especially gifted with technology, they are fascinated by machinery and electronics and spend much time diligently studying and experimenting with them. This fascination often leads Ugnari to invent interesting alternative technology by combining unrelated components together to form new equipment with improved capabilities.
 
 Ugnari also love to gamble and place bets on nearly any activity imaginable. By nature they are fairly friendly, though cautious. However, it is wise to carefully examine the fine print of any business contract made with an Ugnari — they are often devious, even dishonest. Their Mercantile Guild government channels this entrepreneurial energy through commercial institutions where sharp dealing is not just accepted but celebrated.
 
@@ -949,13 +997,15 @@ Ugnari inhabit the tundra wastelands of Ice Glacial planets. They typically buil
 
 # Visareen [TIER C]
 
-Weapon Preference: Missiles
+<img width="1553" alt="Visareen" src="https://github.com/user-attachments/assets/04fdcf75-625a-4850-892b-dbda44c5a962" />
 
-Government: Monarchy (preferred)
+**Weapon Preference:** Missiles
 
-Summary: Peaceful militarists who display strength but rarely use it. Leader-worship culture, large missile fleets for show. Cold diplomatic presence.
+**Government:** Monarchy (preferred)
 
-Lore: The Visareen are a generally peaceful race, however they take extreme pride in the outward show of strength. They will make great efforts to have a very large military, and their entire culture is based around military shows, competitions, and displays. Most Visareen will grow up with the desire to enter and serve in their military forces in some way, viewing military service as the highest form of civic duty.
+**Summary:** Peaceful militarists who display strength but rarely use it. Leader-worship culture, large missile fleets for show. Cold diplomatic presence.
+
+**Lore:** The Visareen are a generally peaceful race, however they take extreme pride in the outward show of strength. They will make great efforts to have a very large military, and their entire culture is based around military shows, competitions, and displays. Most Visareen will grow up with the desire to enter and serve in their military forces in some way, viewing military service as the highest form of civic duty.
 
 The Visareen leader is considered by many Visareen to be a god, and to the rest they believe their leader is directly related to or gifted by a spiritual being. This leader-worship is reflected in their preference for Monarchy, where the sovereign embodies the state, and in their policy of protecting their leader at all costs — the loss of the Visareen monarch would be a spiritual catastrophe, not merely a political transition.
 
@@ -973,13 +1023,15 @@ The Visareen live in large, spread-out communities all centered around their own
 
 # Wekkarus [TIER C]
 
-Weapon Preference: Beams (PulseWave)
+<img width="1553" alt="Wekkarus" src="https://github.com/user-attachments/assets/910ac2b3-0ca1-4435-a4f7-d496ed14cc50" />
 
-Government: No preference (random)
+**Weapon Preference:** Beams (PulseWave)
 
-Summary: Peaceful underwater mollusks with unique PulseWave beam weapons. Force-field technology, defensive isolationists. Strong homeworld defense, low alliance interest.
+**Government:** No preference (random)
 
-Lore: The Wekkarus are large mollusks with distinctive facial mandibles. They live deep in the seas of Ocean planets. They can also live out of water for extended periods but prefer a damp environment. They construct entire underwater cities in the vast caverns and tunnels of the ocean worlds they inhabit. These cities are centers of technology and industry, manufacturing advanced underwater technology that is used throughout the galaxy.
+**Summary:** Peaceful underwater mollusks with unique PulseWave beam weapons. Force-field technology, defensive isolationists. Strong homeworld defense, low alliance interest.
+
+**Lore:** The Wekkarus are large mollusks with distinctive facial mandibles. They live deep in the seas of Ocean planets. They can also live out of water for extended periods but prefer a damp environment. They construct entire underwater cities in the vast caverns and tunnels of the ocean worlds they inhabit. These cities are centers of technology and industry, manufacturing advanced underwater technology that is used throughout the galaxy.
 
 The deep undersea tunnels that the Wekkarus inhabit are also home to an abundance of other marine life — some of it hostile. Wekkarus fear one predator in particular: the leviathan Darkhul, a formidable deep-sea monster that grows to lengths of one hundred meters or more. These creatures have shaped Wekkarus culture profoundly, instilling a defensive mindset that prioritizes protection and fortification over expansion.
 
@@ -997,13 +1049,15 @@ The Wekkarus inhabit the deepest regions of Ocean planets, where their underwate
 
 # XHumans [TIER C]
 
-Weapon Preference: Gravitic
+<img width="1553" alt="XHuman" src="https://github.com/user-attachments/assets/a4212bed-e960-4325-bf97-2f6b3b6b63e6" />
 
-Government: Cybernetic Collective (preferred)
+**Weapon Preference:** Gravitic
 
-Summary: Cybernetically augmented human offshoot governed by neural networks. Gravitic weapons, aggressive collectivists. Born from bioweapon tragedy, despise conventional Humans.
+**Government:** Cybernetic Collective (preferred)
 
-Lore: Biologically and physiologically, XHumans are indistinguishable from Humans. This leads to confusion from other species, though Humans and XHumans insist on the division. XHuman origins centered around an event known in Human history as the Relakis Incident.
+**Summary:** Cybernetically augmented human offshoot governed by neural networks. Gravitic weapons, aggressive collectivists. Born from bioweapon tragedy, despise conventional Humans.
+
+**Lore:** Biologically and physiologically, XHumans are indistinguishable from Humans. This leads to confusion from other species, though Humans and XHumans insist on the division. XHuman origins centered around an event known in Human history as the Relakis Incident.
 
 During the Shakturi conflicts, Humanity desperately tried to develop whatever weapons they could to combat the extragalactic invaders. This included bioweapons from the famed Relakis research institutes. The Relakis Incident involved an accidental release of an intensely painful and virulent laboratory-grown disease. The disease was nearly one hundred percent fatal, victims taking days to die in mind-shattering pain.
 
@@ -1023,13 +1077,15 @@ XHumans inhabit Continental planets, building networked communities connected by
 
 # Ylta [TIER C]
 
-Weapon Preference: Beams and Fighters
+<img width="1553" alt="Ylta" src="https://github.com/user-attachments/assets/7a4c76ce-76aa-409a-898d-109777880712" />
 
-Government: Theocratic Oligarchy (preferred)
+**Weapon Preference:** Beams and Fighters
 
-Summary: Aggressive avian spiritualists governed by a priestly wealth-cult. Carrier-capable beam ships with enhanced strike craft. High war willingness, resource obsession.
+**Government:** Theocratic Oligarchy (preferred)
 
-Lore: The Ylta are a somewhat small avian race with gray or dark plumage and a striking physical presence. They are an aggressive species that often uses quick action to scare others and gain advantage. Their intimidation tactics are effective in diplomacy, where the Ylta project far more menace than their small frames might suggest.
+**Summary:** Aggressive avian spiritualists governed by a priestly wealth-cult. Carrier-capable beam ships with enhanced strike craft. High war willingness, resource obsession.
+
+**Lore:** The Ylta are a somewhat small avian race with gray or dark plumage and a striking physical presence. They are an aggressive species that often uses quick action to scare others and gain advantage. Their intimidation tactics are effective in diplomacy, where the Ylta project far more menace than their small frames might suggest.
 
 Long ago, the Ylta describe a time when they were a race consumed by greed. They labored, betrayed other species at will, and fought wars over material wealth, thinking the acquisition of goods was the sole path to spiritual ascension. Eventually they were completely defeated by their accumulated enemies. The Ylta describe this as their Time of Shadow, as their planet fell under centuries of anarchy and scattered recorded history.
 
@@ -1047,13 +1103,15 @@ The Ylta inhabit Continental planets, building temple-cities where spiritual cer
 
 # Yor [TIER C]
 
-Weapon Preference: Phasers
+<img width="1553" alt="Yor" src="https://github.com/user-attachments/assets/c02a64cf-f062-4de7-b2fd-8f2d8c088d76" />
 
-Government: Military Dictatorship (preferred)
+**Weapon Preference:** Phasers
 
-Summary: Roach/Beetle-like expansionist swarm with adapted Stinger Beam phasers. Low intelligence, steal technology, value spreading to new planets above all else. Bombardment capable.
+**Government:** Military Dictatorship (preferred)
 
-Lore: The Yor resemble beetles or cockroaches of Earth. They rarely communicate with others and seem to value spreading themselves out to other planets above all else. Their exploration and colonization priorities are among the highest in the galaxy, reflecting an instinctive drive to expand that overrides virtually every other consideration.
+**Summary:** Roach/Beetle-like expansionist swarm with adapted Stinger Beam phasers. Low intelligence, steal technology, value spreading to new planets above all else. Bombardment capable.
+
+**Lore:** The Yor resemble beetles or cockroaches of Earth. They rarely communicate with others and seem to value spreading themselves out to other planets above all else. Their exploration and colonization priorities are among the highest in the galaxy, reflecting an instinctive drive to expand that overrides virtually every other consideration.
 
 Yor are not very intelligent but do work well in groups. They do not have a concept of copyright or patent. Stealing ideas is acceptable — advancement in technology comes about because of a common drive toward their own race's power, not personal gain. This collective approach to technological appropriation, combined with their Military Dictatorship government, creates a society that functions like an expansion machine: acquire territory, steal useful technology, expand further.
 
@@ -1071,13 +1129,15 @@ The Yor inhabit Sandy Desert planets, where their sprawling hive-warrens spread 
 
 # Zakkal [TIER C]
 
-Weapon Preference: Railguns, Area-of-Effect and Fighters
+<img width="1553" alt="Zakkal" src="https://github.com/user-attachments/assets/de246bc3-5874-40c8-ae47-4dff0216dc22" />
 
-Government: Republic (preferred)
+**Weapon Preference:** Railguns, Area-of-Effect and Fighters
 
-Summary: Human/Securan hybrid survivors of exile. Adaptive Genetics Lab medical technology, carrier-capable railgun ships. Friendly diplomats, fatalistic philosophy, desert survival experts.
+**Government:** Republic (preferred)
 
-Lore: The Zakkal are a species shrouded in controversy. During the darkest times in the ancient galaxy, when war losses to the Shakturi were enormous, Humans were desperate to replenish their ranks. They covertly attempted to splice Securan DNA into unsuspecting participants to take advantage of the Securan's genetic propensity for reproduction.
+**Summary:** Human/Securan hybrid survivors of exile. Adaptive Genetics Lab medical technology, carrier-capable railgun ships. Friendly diplomats, fatalistic philosophy, desert survival experts.
+
+**Lore:** The Zakkal are a species shrouded in controversy. During the darkest times in the ancient galaxy, when war losses to the Shakturi were enormous, Humans were desperate to replenish their ranks. They covertly attempted to splice Securan DNA into unsuspecting participants to take advantage of the Securan's genetic propensity for reproduction.
 
 The results were somewhat successful, producing an intelligent and fertile species. But the new hybrids were genetically unstable, prone to certain diseases and developmental challenges. When this became known to the Securan State, the Human/Securan alliance was almost shattered beyond repair.
 
@@ -1097,13 +1157,15 @@ The Zakkal inhabit Sandy Desert planets, where their communities blend Human arc
 
 # Zenox [TIER B]
 
-Weapon Preference: Torpedoes with Ion support
+<img width="1553" alt="Zenox" src="https://github.com/user-attachments/assets/b9104edf-5566-4cb3-ba8c-c480ecc40e3a" />
 
-Government: Technocracy (preferred)
+**Weapon Preference:** Torpedoes with Ion support
 
-Summary: Ancient feline scholars who guard galactic secrets. Megatron shield technology, enhanced research. Extremely cautious diplomacy, will not break treaties. Low war willingness.
+**Government:** Technocracy (preferred)
 
-Lore: The Zenox are an ancient feline race with thick golden fur. They are very cautious and will not lightly enter into an agreement with others. Any new treaties they form usually involve an extremely lengthy period of negotiation, with a protracted review phase at every step of the discussions. Zenox ensure that they are absolutely clear on every last detail of the agreement before finally approving it. Once committed, however, their treaty-breaking willingness is the lowest in the galaxy alongside the Kiadian and Zakkal.
+**Summary:** Ancient feline scholars who guard galactic secrets. Megatron shield technology, enhanced research. Extremely cautious diplomacy, will not break treaties. Low war willingness.
+
+**Lore:** The Zenox are an ancient feline race with thick golden fur. They are very cautious and will not lightly enter into an agreement with others. Any new treaties they form usually involve an extremely lengthy period of negotiation, with a protracted review phase at every step of the discussions. Zenox ensure that they are absolutely clear on every last detail of the agreement before finally approving it. Once committed, however, their treaty-breaking willingness is the lowest in the galaxy alongside the Kiadian and Zakkal.
 
 They take a particular interest in recording and preserving galactic history. They seek out items of historical significance from all over the galaxy. Zenox are also outstanding epic storytellers — they draw upon their vast store of old myth and legend to produce unique and compelling tales. Zenox claim to be guardians of secret knowledge of galactic history, some of which they reveal in their stories.
 
