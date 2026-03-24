@@ -40,7 +40,9 @@ TIER D — Underdogs
 <img width="1700" alt="Abbidon" src="https://github.com/user-attachments/assets/7d3b207e-4b1f-4921-9024-4e879b6d1c3f" />
 
 Weapon Preference: Beams and Area-Effect with Ion support
+
 Government: No preference (random)
+
 Summary: Disinterested ocean artists forced into space by catastrophe. Low trade and war priority, high point defense, area denial weapons.
 
 The Abbidon are one of the few species to evolve on ocean planets. Their bodies are naturally quite flat and undulate to propel them through the swirling waters of their planet. Their eyesight is quite poor, but they have a form of natural radar that they emit to navigate. Their bodies are approximately three meters long and they live about ninety years. Their skin is normally dark purple in color but can change depending on their mood.
