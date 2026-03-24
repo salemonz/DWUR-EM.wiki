@@ -1,7 +1,8 @@
 # RACE BALANCE TIERING
 
-This file contains the lore and tier designations for all 46 races in the
-Distant Worlds Universe Refreshed mod. Tiers are used to guide stat balancing.
+I admit to having favorites. This race balance pass is my attempt at splitting up the 46 races into general tiers of capability and--thus--difficulty in either playing against or as.
+
+I have made some arbitrary decisions on which races should exist in which tier. These tiers help me guide racial stat balancing.
 
 TIER S — Ancient Apex
   Mechanoid, Shakturi
