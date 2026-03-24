@@ -89,7 +89,7 @@ Ackdarians also inhabit the small islands and shallow coastal areas of Ocean pla
 
 **Summary:** Biologically-ascended machine drones locked in eternal war with their biological creators, the Khemal. Heavy firepower, enslavement policies, aggressive raider pirate archetype.
 
-**Lore: **The eternal conflict between the Khemal and anti-Khemal, known as the Akhemal, is a cautionary tale of hubris and technological folly. At a certain point in the Khemal's species development, the ability to digitally transfer consciousness was discovered. Many Khemal jumped at the chance for strength and immortality in advanced machine bodies, leaving their frail, short-lived biological bodies behind.
+**Lore:** The eternal conflict between the Khemal and anti-Khemal, known as the Akhemal, is a cautionary tale of hubris and technological folly. At a certain point in the Khemal's species development, the ability to digitally transfer consciousness was discovered. Many Khemal jumped at the chance for strength and immortality in advanced machine bodies, leaving their frail, short-lived biological bodies behind.
 
 While both sides declare the other the aggressors, both the Khemal and Akhemal are absolutely dedicated to the eradication of the other — now as a matter of vengeance and grievance, if not survival. The Akhemal have one consciousness but legions of sub-routines, specific drones, to handle mundane affairs. Communication is through these proxy sub-routine individuals.
 
@@ -111,7 +111,7 @@ When operating as pirates, Akhemal factions are aggressive raiders who capture s
 
 **Summary:** Xenophobic ice-dwelling isolationists with checks-and-balances governance. Strong counter-intelligence, low trade and alliance priority, vigilant border defenders.
 
-**Lore: **The Amonkrie are snake-like warm-blooded reptilian beings just under two meters tall. They prefer to make their homes under the ice of a planet and have very poor eyesight. Their average lifespan is about fifty years. The Amonkrie have a society made up of several tribal-like clusters of governing personnel, each group holding absolute authority over a different sector of their government.
+**Lore:** The Amonkrie are snake-like warm-blooded reptilian beings just under two meters tall. They prefer to make their homes under the ice of a planet and have very poor eyesight. Their average lifespan is about fifty years. The Amonkrie have a society made up of several tribal-like clusters of governing personnel, each group holding absolute authority over a different sector of their government.
 
 They work together in a delicate network of checks and balances, naturally gravitating toward republican forms of governance where power is distributed among multiple authorities. Their society is strongly xenophobic and does not interact well with other races. The Amonkrie are thought to have evolved on a planet far on the rim of the galaxy.
 
@@ -187,7 +187,7 @@ The Banoserit are found in large, unusually vertical cities in the deserts of th
 
 **Summary:** The galaxy's most violent conquerors. Shaktur FireStorm torpedoes, planetary bombardment, enslavement. Relentless raiders who never retreat and break treaties freely.
 
-Lore: The Boskara are a ferocious insectoid race with tough exoskeleton skin. They are the most violent and aggressive race in the known galaxy. They excel in combat, using trickery and deceit to gain the upper hand. They are untrustworthy allies who will break treaties without hesitation when it serves their interests.
+**Lore:** The Boskara are a ferocious insectoid race with tough exoskeleton skin. They are the most violent and aggressive race in the known galaxy. They excel in combat, using trickery and deceit to gain the upper hand. They are untrustworthy allies who will break treaties without hesitation when it serves their interests.
 
 Their instinctive lust for conquest and expansion is without equal. Most other races consider them to be completely without scruples, and thus steer well clear of them. However, the Boskara have a natural ally in the Sluken, their slightly more reasonable close relatives. The Boskara govern through a Hive Mind — a collective consciousness that eliminates internal dissent and allows their entire civilization to act with unified purpose toward conquest.
 
@@ -207,7 +207,7 @@ Boskara typically inhabit the forbidding terrain of Volcanic planets. Communitie
 
 **Weapon Preference:** Fighters and Torpedoes
 
-**Government: **Feudalism (preferred)
+**Government:** Feudalism (preferred)
 
 **Summary:** Flying reptile carrier specialists with exclusive Wyrm/Wyvern/Dragoon fighter tree and Multi-Dimension fighter bays. Moderate fleet maintenance edge, feudal caste society.
 
@@ -229,7 +229,7 @@ Caleph seek out hot places for their homes. They do not have houses or habitats 
 
 <img width="1553" alt="Dessen" src="https://github.com/user-attachments/assets/f2b03b8e-0d45-422d-b7b7-6191e3032247" />
 
-**Weapon Preference: **Railguns
+**Weapon Preference:** Railguns
 
 **Government:** Way of Symbiosis (unique, preferred)
 
@@ -259,7 +259,7 @@ The Dessen inhabit Ocean planets, building their communities in coastal regions 
 
 **Summary:** Treacherous arachnid aggressors with the galaxy's highest treaty-breaking willingness. VelocityDrive hyperdrive specialists. Bombardment-capable, enslave conquered populations.
 
-**Lore: **The Dhayut are large, powerful arachnids with a massive distended head, prominent fangs, and dark fur. They are very aggressive and highly unfriendly. They can also prove to be treacherous partners, betraying their allies whenever expedient. Their willingness to break treaties is the highest of any race in the galaxy — agreements with the Dhayut are merely temporary arrangements of convenience, discarded the moment a better opportunity presents itself.
+**Lore:** The Dhayut are large, powerful arachnids with a massive distended head, prominent fangs, and dark fur. They are very aggressive and highly unfriendly. They can also prove to be treacherous partners, betraying their allies whenever expedient. Their willingness to break treaties is the highest of any race in the galaxy — agreements with the Dhayut are merely temporary arrangements of convenience, discarded the moment a better opportunity presents itself.
 
 They reproduce at a low rate, and thus their populations can take some time to grow. This slow growth is offset by their willingness to seize the colonies and populations of others through conquest. When angered, Dhayut can become frenzied and temporarily insane, acting instinctively wild. At these times they are extremely dangerous, becoming totally fearless when attacking.
 
@@ -353,13 +353,15 @@ Gizurean typically build their cavernous underground homes in rocky areas of San
 
 # Haakonish [TIER C]
 
-Weapon Preference: Graviton Beams and Area Weapons
+<img width="1553" alt="Haakonish" src="https://github.com/user-attachments/assets/6aa7e22c-7796-424c-824e-23da90e4f454" />
 
-Government: Mercantile Guild (unique, preferred)
+**Weapon Preference:** Graviton Beams and Area Weapons
 
-Summary: Galaxy's premier merchants operating through a Mercantile Guild. Graviton beam technology, High Density Fuel Cells. Low war willingness, high alliance and tourism priority.
+**Government:** Mercantile Guild (unique, preferred)
 
-Lore: The Haakonish are a bipedal reptilian race. They have broad, flat heads with prominent protrusions on each side. These protrusions are nasal cavities that provide the Haakonish with an unrivaled sense of smell. They have very poor eyesight but compensate for this with their other senses. They are intelligent and can be quite aggressive when their commercial interests are threatened.
+**Summary:** Galaxy's premier merchants operating through a Mercantile Guild. Graviton beam technology, High Density Fuel Cells. Low war willingness, high alliance and tourism priority.
+
+**Lore:** The Haakonish are a bipedal reptilian race. They have broad, flat heads with prominent protrusions on each side. These protrusions are nasal cavities that provide the Haakonish with an unrivaled sense of smell. They have very poor eyesight but compensate for this with their other senses. They are intelligent and can be quite aggressive when their commercial interests are threatened.
 
 Haakonish are highly pretentious. They have a strong sense of their own racial superiority, particularly in matters of commerce and trade. This arrogance does not make them popular with other races, and they have a tendency toward xenophobia — though this is tempered by their recognition that trade requires willing partners. Their Mercantile Guild government reflects their commercial obsession, with political power flowing to the most successful merchant houses.
 
@@ -375,13 +377,15 @@ Haakonish typically live in fully enclosed biospheres in coastal areas of Contin
 
 # Humans [TIER B]
 
-Weapon Preference: Missiles
+<img width="1553" alt="Human" src="https://github.com/user-attachments/assets/8564bc10-5307-4ddc-8ad8-b172e10ebb56" />
 
-Government: Corporate Nationalism (preferred)
+**Weapon Preference:** Missiles
 
-Summary: Well-rounded, diplomatically skilled. Strong trade and research, missile weapons, Guardian point defense technology. Balanced approach to all aspects of empire management.
+**Government:** Corporate Nationalism (preferred)
 
-Lore: Humans are tall, largely hairless bipedal mammals. They are intelligent, cunning, and resourceful, and have spread across the galaxy. They are friendly by nature, but others sometimes view them as scheming and manipulative. Humans value political power and influence above all else. They revel in subtle maneuvering and intrigue as they accumulate greater political control. They have an amazing talent for recognizing opportunities for political advancement.
+**Summary:** Well-rounded, diplomatically skilled. Strong trade and research, missile weapons, Guardian point defense technology. Balanced approach to all aspects of empire management.
+
+**Lore:** Humans are tall, largely hairless bipedal mammals. They are intelligent, cunning, and resourceful, and have spread across the galaxy. They are friendly by nature, but others sometimes view them as scheming and manipulative. Humans value political power and influence above all else. They revel in subtle maneuvering and intrigue as they accumulate greater political control. They have an amazing talent for recognizing opportunities for political advancement.
 
 Their natural abilities make them excellent diplomats. Human negotiating skills are renowned — they can transform nearly any apparently hopeless situation to their advantage. This diplomatic talent is reflected in their strong trade and alliance priorities, along with a well-developed tourism industry that generates substantial revenue.
 
