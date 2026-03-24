@@ -1,4 +1,4 @@
-# Race changes
+# RACE CHANGES
 
 This update introduces the first pass of race balance changes for DWU 
 Refreshed. The goal is to ensure every race feels distinct and has a 
@@ -307,10 +307,7 @@ governments that match their lore:
   - Zakkal → Republic (friendly, communal, adapted through 
     collective ingenuity)
 
-
-==========================================================
-EMPIRE POLICY CHANGES
-==========================================================
+# EMPIRE POLICY CHANGES
 
 A comprehensive pass across all 46 race policy files to ensure 
 AI behavior matches race lore and identity. Previously, 30+ 
@@ -513,9 +510,7 @@ COLONIZATION PRIORITY FIXES
     (Desert native, was prioritizing wrong planet type)
 
 
-==========================================================
-DESIGN TEMPLATE CHANGES
-==========================================================
+# DESIGN TEMPLATE CHANGES
 
 A targeted pass across 14 races (33 template files) to ensure 
 ship designs reflect stated weapon preferences and racial 
@@ -645,9 +640,7 @@ alongside their espionage-focused policy changes.
   - Cruiser: ScannerJammer 0 → 1
 
 
-==========================================================
-PIRATE POLICY CHANGES
-==========================================================
+# PIRATE POLICY CHANGES
 
 A full overhaul of all 46 pirate faction policy files. 
 Previously, 29 of 37 working pirate files shared identical 
@@ -765,9 +758,7 @@ OPPORTUNISTIC SCAVENGERS (15 races)
   (hospitality even as pirates), Zenox ResearchPri=2
 
 
-==========================================================
-PIRATE DESIGN TEMPLATE CHANGES
-==========================================================
+# PIRATE DESIGN TEMPLATE CHANGES
 
 A full overhaul of pirate ship design templates across all 46 
 races (493 files affected). Previously, 12 races had no pirate 
