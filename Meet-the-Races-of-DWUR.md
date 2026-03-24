@@ -81,13 +81,15 @@ Ackdarians also inhabit the small islands and shallow coastal areas of Ocean pla
 
 # Akhemal [TIER C]
 
-Weapon Preference: Railguns, Bombardment, Area-of-Effect and Ion
+<img width="1553" alt="Akhemal" src="https://github.com/user-attachments/assets/b746eb94-327a-45c4-b03a-1fe25b527ecc" />
 
-Government: Core Consciousness (unique, cannot change)
+**Weapon Preference:** Railguns, Bombardment, Area-of-Effect and Ion
 
-Summary: Biologically-ascended machine drones locked in eternal war with their biological creators, the Khemal. Heavy firepower, enslavement policies, aggressive raider pirate archetype.
+**Government:** Core Consciousness (unique, cannot change)
 
-Lore: The eternal conflict between the Khemal and anti-Khemal, known as the Akhemal, is a cautionary tale of hubris and technological folly. At a certain point in the Khemal's species development, the ability to digitally transfer consciousness was discovered. Many Khemal jumped at the chance for strength and immortality in advanced machine bodies, leaving their frail, short-lived biological bodies behind.
+**Summary:** Biologically-ascended machine drones locked in eternal war with their biological creators, the Khemal. Heavy firepower, enslavement policies, aggressive raider pirate archetype.
+
+**Lore: **The eternal conflict between the Khemal and anti-Khemal, known as the Akhemal, is a cautionary tale of hubris and technological folly. At a certain point in the Khemal's species development, the ability to digitally transfer consciousness was discovered. Many Khemal jumped at the chance for strength and immortality in advanced machine bodies, leaving their frail, short-lived biological bodies behind.
 
 While both sides declare the other the aggressors, both the Khemal and Akhemal are absolutely dedicated to the eradication of the other — now as a matter of vengeance and grievance, if not survival. The Akhemal have one consciousness but legions of sub-routines, specific drones, to handle mundane affairs. Communication is through these proxy sub-routine individuals.
 
@@ -101,13 +103,15 @@ When operating as pirates, Akhemal factions are aggressive raiders who capture s
 
 # Amonkrie [TIER C]
 
-Weapon Preference: Railguns and Missiles
+<img width="1553" alt="Amonkrie" src="https://github.com/user-attachments/assets/4d93f9b9-1a69-40d3-a296-901c25f87dea" />
 
-Government: Republic (preferred)
+**Weapon Preference:** Railguns and Missiles
 
-Summary: Xenophobic ice-dwelling isolationists with checks-and-balances governance. Strong counter-intelligence, low trade and alliance priority, vigilant border defenders.
+**Government:** Republic (preferred)
 
-Lore: The Amonkrie are snake-like warm-blooded reptilian beings just under two meters tall. They prefer to make their homes under the ice of a planet and have very poor eyesight. Their average lifespan is about fifty years. The Amonkrie have a society made up of several tribal-like clusters of governing personnel, each group holding absolute authority over a different sector of their government.
+**Summary:** Xenophobic ice-dwelling isolationists with checks-and-balances governance. Strong counter-intelligence, low trade and alliance priority, vigilant border defenders.
+
+**Lore: **The Amonkrie are snake-like warm-blooded reptilian beings just under two meters tall. They prefer to make their homes under the ice of a planet and have very poor eyesight. Their average lifespan is about fifty years. The Amonkrie have a society made up of several tribal-like clusters of governing personnel, each group holding absolute authority over a different sector of their government.
 
 They work together in a delicate network of checks and balances, naturally gravitating toward republican forms of governance where power is distributed among multiple authorities. Their society is strongly xenophobic and does not interact well with other races. The Amonkrie are thought to have evolved on a planet far on the rim of the galaxy.
 
