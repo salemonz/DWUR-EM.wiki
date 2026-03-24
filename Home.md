@@ -8,7 +8,7 @@ Distant Worlds Universe Refreshed started as a mod compilation a few years back.
 
 But as things progressed, I found myself needing more art assets to fill in gaps and wanting to tweak/fix more and more aspects of DWU. So, eventually DWUR became a mod in and of itself, swapping out art assets and now even getting into modifying the AI and tweaking game balance as well.
 
-### /========== What does DWUR change? ==========\
+# What does DWUR Change?
 
 Quite a bit, actually. DWUR added/edited:
 * Incorporated the races from Haree's Expanded Races mod, bringing the total playable races of DWUR to 44.
