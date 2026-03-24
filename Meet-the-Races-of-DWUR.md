@@ -1,6 +1,6 @@
 # RACE BALANCE TIERING
 
-I admit to having favorites. This race balance pass is my attempt at splitting up the 46 races into general tiers of capability and--thus--difficulty in either playing against or as.
+I admit to having favorites. This race balance pass is my attempt at splitting up the 46 races into general tiers of capability and, thus, difficulty in either playing against or as.
 
 I have made some arbitrary decisions on which races should exist in which tier. These tiers help me guide racial stat balancing.
 
@@ -51,7 +51,6 @@ Their disinterest in material wealth makes them unlikely trading partners, and t
 
 Abbidon inhabit the oceans and coastal shallows of Ocean planets, where they build modest communities beneath the waves. They may also colonize Marshy Swamp worlds where the waterways suit their undulating form of locomotion.
 
-
 # Ackdarians [TIER C]
 
 Weapon Preference: Torpedoes
@@ -73,10 +72,8 @@ Ackdarians prefer diplomacy and trade over confrontation. They actively seek all
 When encountered as pirate factions, Ackdarian pirates are timid scavengers who avoid direct confrontation. They prefer to salvage what they can from the margins of conflict rather than initiating it. Their pirate fleets are small and lightly armed, reflecting the race's fundamentally peaceful nature even in lawlessness.
 
 Ackdarians also inhabit the small islands and shallow coastal areas of Ocean planets, building communities that span both the surface and the depths below.
--e 
-================================================================================
 
-Akhemal [TIER C]
+# Akhemal [TIER C]
 
 Weapon Preference: Railguns, Bombardment, Area-of-Effect and Ion
 
@@ -95,10 +92,8 @@ Their weapons philosophy reflects their mechanical nature: railguns for precise 
 Despite their fearsome arsenal, the Akhemal's power is tempered by the endless drain of their war against the Khemal. Their ship maintenance savings, troop maintenance, and war weariness tolerance have all been worn down by centuries of conflict: First with the Khemal, then the Shakturi, now again searching for enemies in their re-emergence. They are a race consumed by war.
 
 When operating as pirates, Akhemal factions are aggressive raiders who capture ships, enslave populations, and show no interest in diplomacy or trade. Their fleets are built for direct confrontation, and they will fight until significant damage is sustained before withdrawing.
--e 
-================================================================================
 
-Amonkrie [TIER C]
+# Amonkrie [TIER C]
 
 Weapon Preference: Railguns and Missiles
 
