@@ -1,6 +1,3 @@
-Distant Worlds Universe Refreshed — Component Balance Changelog
-================================================================
-
 This update addresses weapon balance across the component and research 
 files. The goals are: smooth tech tier progression within each weapon 
 family, distinct identities between weapon types, and closing the gap 
@@ -8,9 +5,7 @@ where endgame torpedoes outperformed dedicated super weapons on a
 per-size basis.
 
 
-==========================================================
-ENDGAME TORPEDO REBALANCING
-==========================================================
+# ENDGAME TORPEDO REBALANCING
 
 The three endgame torpedoes — Sub-Space, Gravitic, and Tachyon — were 
 dramatically overpowered relative to every other weapon system in the 
