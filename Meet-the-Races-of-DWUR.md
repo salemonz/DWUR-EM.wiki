@@ -1,6 +1,4 @@
-================================================================================
-DISTANT WORLDS UNIVERSE REFRESHED — RACE BALANCE TIERING
-================================================================================
+# DISTANT WORLDS UNIVERSE REFRESHED — RACE BALANCE TIERING
 
 This file contains the lore and tier designations for all 46 races in the
 Distant Worlds Universe Refreshed mod. Tiers are used to guide stat balancing.
@@ -36,9 +34,7 @@ TIER D — Underdogs
   intelligence, passive nature, or lack of ambition. They offer a more
   challenging or unconventional playstyle.
 
-================================================================================
-
-Abbidon [TIER C]
+## Abbidon [TIER C]
 
 Weapon Preference: Beams and Area-Effect with Ion support
 Government: No preference (random)
