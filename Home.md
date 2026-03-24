@@ -29,11 +29,11 @@ Quite a bit, actually. DWUR added/edited:
 * 184 revised planet graphics (re-did all but the gas giants)
 * and more? (Honestly, I've probably edited other things along the way)
 
-### /========== Oh, you use generative AI in your images? Yuck. ==========\
+# Oh, you use generative AI in your images? Yuck.
 
 I do use genAI in my workflow, yes, along with my various photo editing and 3d software. I'm a former freelance graphic designer and journalist. Now I'm a Dad and a spouse with much less time for gaming and not much money for an art budget. DUWR has a few thousand images in it. DWUR will always be free. It's for a 15+ year old game. I've made my peace with it.
 
-### /========== DWUR-EM (Expansion Mod Version!) ==========\
+# DWUR-EM (Expansion Mod Version!)
 
 This version of DWUR requires Alvek's Expansion Mod for Distant Worlds Universe. It fixes many memory issues and low-resolution options that DWU suffers from. In fact, vanilla DWU doesn't load for me any longer WITHOUT Alvek's Expansion Mod.
 
