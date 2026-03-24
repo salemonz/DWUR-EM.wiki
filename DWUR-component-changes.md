@@ -68,9 +68,7 @@ Gravitic (64.3) / Tachyon (70.0), with each step roughly doubling
 rather than the previous 3x-8x leaps.
 
 
-==========================================================
-LIGHT RAIL GUN — ENERGY EFFICIENCY
-==========================================================
+# LIGHT RAIL GUN — ENERGY EFFICIENCY
 
 LIGHT RAIL GUN (Component 107)
 -------------------------------
@@ -95,9 +93,7 @@ Research improvements updated:
   - Advanced Light Rail Guns (TL4): Energy 10 → 6
 
 
-==========================================================
-TYPE I MISSILE — EARLY GAME VIABILITY
-==========================================================
+# TYPE I MISSILE — EARLY GAME VIABILITY
 
 TYPE I MISSILE (Component 128, Research Project 48)
 ---------------------------------------------------
@@ -115,9 +111,7 @@ as a bridge to the TL2 missile upgrades.
   - DPS at TL1: 2.4 → 3.2
 
 
-==========================================================
-GUARDIAN POINT DEFENSE — DPS CAP
-==========================================================
+# GUARDIAN POINT DEFENSE — DPS CAP
 
 GUARDIAN APD (Component 190, Research Project 627)
 --------------------------------------------------
@@ -145,9 +139,7 @@ margin. The race-specific identity is preserved without the numbers
 being absurd.
 
 
-==========================================================
-CASLON MISSILE — FIRE RATE IMPROVEMENT
-==========================================================
+# CASLON MISSILE — FIRE RATE IMPROVEMENT
 
 CASLON MISSILE (Component 154)
 ------------------------------
@@ -169,9 +161,7 @@ Research improvements updated:
   - Advanced Caslon Missiles (TL5): Fire Rate 10000 → 8000
 
 
-==========================================================
-DEFENSE BALANCE CHANGES
-==========================================================
+# DEFENSE BALANCE CHANGES
 
 
 MEGATRON Z4 SHIELDS — TL8 CAP (Research Project 386)
@@ -240,10 +230,7 @@ times. The two RepairBots now represent a real design choice:
     S2F7 (Ikkuro):     900% reduction,   1s repair  (Size 2)
 
 
-==========================================================
-ENGINE & MOVEMENT BALANCE CHANGES
-==========================================================
-
+# ENGINE & MOVEMENT BALANCE CHANGES
 
 MULTI-VECTOR JETS — ENDGAME BUFF (Research Projects 149, 150)
 --------------------------------------------------------------
@@ -295,10 +282,7 @@ Hyperdrive comparison at TL9 max research:
   Dhayut:       60000 speed,  1s init, 185 en/s  (best overall)
 
 
-==========================================================
-FIGHTER BALANCE CHANGES
-==========================================================
-
+# FIGHTER BALANCE CHANGES
 
 OMEGA STAR-BOMBER (Fighter ID 18) — DPS FIX
 ---------------------------------------------
@@ -341,10 +325,7 @@ TYPO FIXES (Fighter IDs 10, 11)
   - "Topredo Assault Bomber" → "Torpedo Assault Bomber"
 
 
-==========================================================
-FACILITY BALANCE CHANGES
-==========================================================
-
+# FACILITY BALANCE CHANGES
 
 MERKIDOR PLANETARY FORTRESS (Facility ID 11)
 ----------------------------------------------
@@ -362,10 +343,7 @@ while the Dwarf Fortress at TL7 (+50%) remains the stronger
 late-game option for dedicated fortress colonies.
 
 
-==========================================================
-RACE RESEARCH ORDER CHANGES
-==========================================================
-
+# RACE RESEARCH ORDER CHANGES
 
 HUMAN — WEAPONS RESEARCH ORDER
 --------------------------------
