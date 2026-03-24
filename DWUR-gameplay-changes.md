@@ -213,8 +213,6 @@ hybrid vigor, but no longer a dominant outlier.
   - Adaptive Genetics Lab Effectiveness: 550 → 350
 
 
-***
-
 # GOVERNMENT CHANGES
 
 Four new government types have been added to better represent 
