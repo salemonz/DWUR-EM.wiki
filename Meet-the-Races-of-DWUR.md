@@ -57,12 +57,15 @@ Abbidon inhabit the oceans and coastal shallows of Ocean planets, where they bui
 
 # Ackdarians [TIER C]
 
+<img width="1553" alt="Ackdarian" src="https://github.com/user-attachments/assets/8bcab58e-793f-4b5d-a9c1-76b41b9a5d34" />
 
+**Weapon Preference:** Torpedoes
 
-Weapon Preference: Torpedoes
-Government: No preference (random)
-Summary: Peaceful, friendly semi-aquatic shipbuilders. Excellent torpedo ships with fuel-efficient TurboThruster engines. Strong alliance-seekers.
-Lore: Ackdarians are highly industrious, semi-aquatic marine mammals. They have large webbed hands and feet, making them excellent swimmers. However, their hands are also quite dexterous and they are equally happy living out of water. Ackdarians are intelligent, peaceful, and friendly. They have a rich culture that focuses on the hybrid nature of their living environment, encompassing both water and land.
+**Government:** No preference (random)
+
+**Summary:** Peaceful, friendly semi-aquatic shipbuilders. Excellent torpedo ships with fuel-efficient TurboThruster engines. Strong alliance-seekers.
+
+**Lore:** Ackdarians are highly industrious, semi-aquatic marine mammals. They have large webbed hands and feet, making them excellent swimmers. However, their hands are also quite dexterous and they are equally happy living out of water. Ackdarians are intelligent, peaceful, and friendly. They have a rich culture that focuses on the hybrid nature of their living environment, encompassing both water and land.
 
 They excel in building highly maintainable starships. Their technology includes the advanced TurboThruster, an extremely fuel-efficient engine, allowing Ackdarian starships to use less fuel and travel farther. Combined with their natural talent for ship construction, Ackdarian vessels are known throughout the galaxy for their reliability and endurance.
 
