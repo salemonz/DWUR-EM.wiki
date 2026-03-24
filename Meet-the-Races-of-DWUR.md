@@ -37,6 +37,9 @@ TIER D — Underdogs
 
 # Abbidon [TIER C]
 
+<img width="50%" alt="Abbidon" src="https://github.com/user-attachments/assets/7d3b207e-4b1f-4921-9024-4e879b6d1c3f" />
+
+
 Weapon Preference: Beams and Area-Effect with Ion support
 Government: No preference (random)
 Summary: Disinterested ocean artists forced into space by catastrophe. Low trade and war priority, high point defense, area denial weapons.
