@@ -114,10 +114,8 @@ Their weapons technology centers on railguns and missiles — weapons that can s
 When operating as pirate factions, Amonkrie pirates function as reliable mercenary contractors. Their xenophobic nature makes them suspicious of clients, but they honor contracts once accepted — a pragmatic extension of their checks-and-balances philosophy. They will take both attack and defense contracts, preferring to operate at arm's length from their employers while maintaining professional standards.
 
 The Amonkrie inhabit the frozen caverns and subsurface tunnels of Ice planets, building their communities in the deep cold where few other species would venture.
--e 
-================================================================================
 
-Atuuk [TIER D]
+# Atuuk [TIER D]
 
 Weapon Preference: Railguns
 
@@ -140,10 +138,8 @@ Their satisfaction with life has been tempered by the realities of a technologic
 When encountered as pirate factions, Atuuk pirates are timid scavengers with small, lightly armed fleets. They flee at the first sign of serious resistance and prefer to pick through the leftovers of other factions' conflicts.
 
 Atuuk live in crude tree-huts on Continental or Marshy Swamp planets, clustered in family groups that can number in the hundreds.
--e 
-================================================================================
 
-Banoserit [TIER C]
+# Banoserit [TIER C]
 
 Weapon Preference: Phasers
 
@@ -166,10 +162,8 @@ In diplomacy, the Banoserit seek alliances with races they consider morally upri
 When operating as pirate factions, Banoserit pirates function as smuggler networks rather than violent raiders. They leverage their exceptional sensor technology and intelligence capabilities to run covert trade operations, avoiding direct combat whenever possible. Even in piracy, the Banoserit maintain a code of conduct — they simply define its boundaries differently than lawful society might prefer.
 
 The Banoserit are found in large, unusually vertical cities in the deserts of the driest planets, where their architecture reaches toward the skies their ancestors once ruled.
--e 
-================================================================================
 
-Boskara [TIER B]
+# Boskara [TIER B]
 
 Weapon Preference: Torpedoes and Bombardment
 
@@ -190,10 +184,8 @@ Conquered populations are enslaved without exception. The Boskara view other spe
 When operating as pirate factions, Boskara pirates are the most dangerous raiders in the galaxy. Their fleets are large, heavily armed, and built for direct confrontation. They always capture ships they can overpower, enslave civilian populations, and show no interest in smuggling contracts or defensive arrangements. Boskaran pirate fleets fight longer and harder than any other pirate faction.
 
 Boskara typically inhabit the forbidding terrain of Volcanic planets. Communities may sometimes also be found in the rocky mountains of Sandy Desert planets.
--e 
-================================================================================
 
-Caleph [TIER C]
+# Caleph [TIER C]
 
 Weapon Preference: Fighters and Torpedoes
 
@@ -214,10 +206,8 @@ The Caleph retain a modest advantage in fleet maintenance costs, reflecting thei
 When operating as pirate factions, Caleph pirates function as professional mercenary contractors. They build proportionally more carriers than other pirate factions, leveraging their fighter superiority to fulfill contracts. Their pirate capital ships carry fighters alongside torpedoes, maintaining their carrier identity even outside the law.
 
 Caleph seek out hot places for their homes. They do not have houses or habitats like most races — they claim tracts of land as territories. This can be as a family or pack, less often as an individual. They primarily inhabit Volcanic planets and the arid regions of Sandy Desert worlds.
--e 
-================================================================================
 
-Dessen [TIER C]
+# Dessen [TIER C]
 
 Weapon Preference: Railguns
 
@@ -238,10 +228,8 @@ Their ships reflect this shadow warfare doctrine. Dessen capital ships and cruis
 When operating as pirate factions, Dessen pirates are smuggler networks that use espionage and sabotage freely against any target. Their ships carry stealth technology even as pirates, and they invest heavily in intelligence operations. They avoid direct combat, preferring to profit from the shadows.
 
 The Dessen inhabit Ocean planets, building their communities in coastal regions where water and land meet — a fitting metaphor for a race that exists at the boundary between cooperation and control.
--e 
-================================================================================
 
-Dhayut [TIER C]
+# Dhayut [TIER C]
 
 Weapon Preference: Railguns
 
@@ -262,10 +250,8 @@ Their weapons doctrine centers on railguns supplemented by bombardment weapons. 
 When operating as pirate factions, Dhayut pirates are aggressive raiders with the highest treaty-breaking tendency of any pirate faction. They will accept contracts and then betray their clients if a more profitable opportunity arises. Their pirate fleets are well-armed and fight with determination, withdrawing only when shields are critically depleted.
 
 The natural habitats of the Dhayut are rocky retreats on Sandy Desert planets, but they may also be found on Continental or Marshy Swamp planets.
--e 
-================================================================================
 
-Drushocka [TIER C]
+# Drushocka [TIER C]
 
 Weapon Preference: Gravitic, Area-of-Effect and Ion
 
@@ -288,10 +274,8 @@ Their approach to diplomacy is as straightforward as everything else about them.
 When operating as pirate factions, Drushocka pirates are aggressive raiders. Their natural toughness makes them fearless in combat, and they will engage with low battle caution, trusting their crystalline armor to absorb punishment that would destroy lesser ships.
 
 Drushocka inhabit the harsh terrain of Volcanic planets, where lightning storms rage across the landscape they call home.
--e 
-================================================================================
 
-Enton [TIER C]
+# Enton [TIER C]
 
 Weapon Preference: Graviton Beams and Area Weapons
 
@@ -314,10 +298,8 @@ Enton live very solitary lives outside of their work. Many jobs for an Enton can
 When operating as pirate factions, Enton pirates are timid scavengers who use their stealth technology to avoid detection. They observe and collect information, occasionally salvaging from battlefields, but almost never initiate combat. Their pirate fleets are small and flee at the first sign of resistance, preferring to vanish back into the sensor noise.
 
 The Enton inhabit Continental planets, building small, isolated outposts that are often overlooked by more gregarious species.
--e 
-================================================================================
 
-Gizurean [TIER D]
+# Gizurean [TIER D]
 
 Weapon Preference: Beams and Bombardment
 
@@ -340,10 +322,8 @@ They are willing to break treaties, though not as eagerly as the Dhayut — the 
 When operating as pirate factions, Gizurean pirates are aggressive raiders who attack anything they can overpower. Their fleets are well-armed with beam weapons and bombardment capability, and they show no interest in smuggling or mercenary contracts. They fight with determination but lack tactical sophistication.
 
 Gizurean typically build their cavernous underground homes in rocky areas of Sandy Desert planets, but can sometimes also be found on Volcanic planets where the heat suits their exothermic physiology.
--e 
-================================================================================
 
-Haakonish [TIER C]
+# Haakonish [TIER C]
 
 Weapon Preference: Graviton Beams and Area Weapons
 
@@ -364,10 +344,8 @@ Their graviton beam and area weapons technology provides a respectable military 
 When operating as pirate factions, Haakonish pirates are sophisticated smuggler networks. They invest heavily in civilian trade infrastructure, building fleets of freighters, mining ships, and passenger vessels alongside their modest military forces. They avoid direct combat, fleeing at the first sign of trouble, and accept defensive contracts from empires willing to pay for protection. Their smuggling operations are among the most profitable in the galaxy.
 
 Haakonish typically live in fully enclosed biospheres in coastal areas of Continental and Marshy Swamp planets, where their mercantile empires sprawl across the landscape.
--e 
-================================================================================
 
-Humans [TIER B]
+# Humans [TIER B]
 
 Weapon Preference: Missiles
 
@@ -390,10 +368,8 @@ Humans have a mysterious past, cloaked in ambiguity. It is unclear where they or
 When operating as pirate factions, Human pirates function as professional mercenary contractors. They accept both attack and defense contracts, maintain balanced fleets, and operate with the same pragmatic flexibility that characterizes Human civilization at large.
 
 Their preferred habitats are the lowland plains of Continental or Marshy Swamp planets, though they may sometimes also be found on Sandy Desert planets.
--e 
-================================================================================
 
-Ikkuro [TIER C]
+# Ikkuro [TIER C]
 
 Weapon Preference: Phasers and Assault Pods
 
@@ -414,10 +390,8 @@ This boarding-focused approach extends to their pirate operations, where Ikkuro 
 In diplomacy, the Ikkuro prefer low trade engagement and minimal alliances, reflecting their natural caution around strangers. They are more interested in subjugation and expansion than in building commercial networks, trusting their mechanical skills and boarding tactics to acquire what they need.
 
 Their typical habitats are tree-dwellings high in the forest canopies on Continental planets, where their powerful limbs allow them to traverse the canopy with ease.
--e 
-================================================================================
 
-Jintus [TIER C]
+# Jintus [TIER C]
 
 Weapon Preference: Railguns
 
@@ -436,10 +410,8 @@ Their weapons technology centers on railguns — reliable, straightforward kinet
 When encountered as pirate factions, Jintus pirates operate as smuggler networks, leveraging their alliance-building skills to cultivate relationships with multiple factions simultaneously. Their pirate fleets are small and avoid direct combat, preferring to profit through trade and intelligence rather than raiding.
 
 Jintus inhabit caves and other natural or intelligently made shelters on Ice planets. Not very good engineers, they will kill or drive out occupants of these potential habitats to find warm homes, showing a ruthless pragmatism that belies their seemingly harmless appearance.
--e 
-================================================================================
 
-Keskudons [TIER A]
+# Keskudons [TIER A]
 
 Weapon Preference: Torpedoes and Bombardment
 
@@ -462,10 +434,8 @@ Their trade and tourism priorities are effectively zero. The Keskudons do not tr
 When operating as pirate factions, Keskudon pirates are the most dangerous raiders alongside the Shakturi and Boskara. Their war willingness is the highest of any pirate faction, and they enslave every population they capture. They build large, heavily armed fleets and fight with relentless aggression.
 
 Keskudons prefer hotter climates. Without a relatively high amount of ambient energy, they become dormant and docile. They inhabit Volcanic planets, where the heat sustains their ancient metabolisms.
--e 
-================================================================================
 
-Ketarov [TIER C]
+# Ketarov [TIER C]
 
 Weapon Preference: Graviton Beams and Area Weapons
 
@@ -486,10 +456,8 @@ Their espionage bonus is among the highest in the galaxy, reflecting the enormou
 When operating as pirate factions, Ketarov pirates function as sophisticated smuggler networks. Their intelligence-gathering expertise translates naturally into smuggling operations, where knowing what cargo is valuable and where it can be sold discreetly is more important than raw military power. They invest heavily in civilian trade infrastructure and avoid direct combat, preferring to profit from the information they gather rather than risking their ships in battle.
 
 Ketarov are usually found in large communities dwelling on the open plains of Continental or Marshy Swamp planets, where their corporate towers rise above carefully manicured grounds concealing extensive underground intelligence facilities.
--e 
-================================================================================
 
-Khemal [TIER C]
+# Khemal [TIER C]
 
 Weapon Preference: Torpedoes and Assault Pods
 
@@ -510,10 +478,8 @@ Despite their martial intensity, the Khemal maintain moderate diplomatic engagem
 When operating as pirate factions, Khemal pirates function as mercenary contractors. Their boarding expertise makes them valuable for ship-capture operations, and they accept contracts with professional dedication. Their pirate fleets prioritize torpedo weapons and assault pods, maintaining their boarding-focused identity even outside legitimate society.
 
 The Khemal inhabit Continental planets, building vibrant communities where art galleries stand alongside combat training facilities, and theatrical performances often feature choreographed combat sequences that blur the line between entertainment and warfare.
--e 
-================================================================================
 
-Kiadian [TIER B]
+# Kiadian [TIER B]
 
 Weapon Preference: Torpedoes
 
@@ -534,10 +500,8 @@ They are also a very proud race, and they revel in undertaking impossible assign
 When operating as pirate factions, Kiadian pirates function as professional mercenary contractors of the highest caliber. They honor every contract they accept, their ECM-equipped ships make them difficult to pin down, and their counter-intelligence investment is the highest of any pirate faction. Clients who hire Kiadian pirates know they are getting reliable service.
 
 The typical habitats of the Kiadian are the mountains and low plains of Continental and Marshy Swamp planets, where their contemplative society thrives in environments of natural beauty.
--e 
-================================================================================
 
-Lemeresh [TIER A]
+# Lemeresh [TIER A]
 
 Weapon Preference: Phasers
 
@@ -558,10 +522,8 @@ Their approach to diplomacy is cautious and measured. They have moderate war wil
 When operating as pirate factions, Lemeresh pirates are formidable mercenary contractors. They build larger military fleets than most pirate factions and fight with low battle caution, trusting their superior technology to carry the day. Their phaser weapons and Crystalline Armor make them dangerous opponents even for well-equipped empire navies.
 
 The Lemeresh dwell in the deepest oceans of Ocean planets, their vast underwater cities hidden beneath miles of water where few other species dare to venture.
--e 
-================================================================================
 
-Mechanoid [TIER S]
+# Mechanoid [TIER S]
 
 Weapon Preference: Beams
 
@@ -580,10 +542,8 @@ Their Way of the Ancients government reflects a civilization of incomprehensible
 Mechanoid beam weapons are devastatingly powerful, with capital ship loadouts that dwarf any other race. Their fleet composition is unlike any other civilization, consisting almost entirely of massive capital ships and carriers with no smaller escort or frigate-class vessels. Every Mechanoid ship is a fortress.
 
 They show no interest in trade, tourism, exploration, alliances, or any other form of galactic engagement. Their research priority is minimal — they already possess technology far beyond what other races can achieve. Their military construction level is low; their existing fleet is sufficient to destroy anything that threatens Utopia.
--e 
-================================================================================
 
-Mortalen [TIER B]
+# Mortalen [TIER B]
 
 Weapon Preference: Missiles and Fighters
 
@@ -606,10 +566,8 @@ Despite their martial focus, the Mortalen are not mindless brutes. They form all
 When operating as pirate factions, Mortalen pirates are the most fearless raiders in the galaxy. Their ships never flee, their fleets carry fighters alongside missiles, and they attack with the same honor-driven ferocity that characterizes their civilization. Mortalen pirate leaders measure their worth by the enemies they have defeated, not the wealth they have accumulated.
 
 Mortalen are normally found living in simple block dwellings in the scrub-covered canyon floors of Sandy Desert planets. They can also be found on Continental or Marshy Swamp planets.
--e 
-================================================================================
 
-Napoar [TIER C]
+# Napoar [TIER C]
 
 Weapon Preference: Missiles and Fighters
 
@@ -632,10 +590,8 @@ Despite their pacifism, the Napoar are not helpless. Their technology is competi
 When operating as pirate factions, Napoar pirates are opportunistic scavengers — the least aggressive pirate type. Their small fleets flee immediately from combat and prefer to salvage what others leave behind. Even as pirates, the Napoar lack the ruthlessness to mount organized raids or boarding operations.
 
 The Napoar inhabit Volcanic planets, where the geological energy sources complement their solar cell technology and their cybernetic bodies tolerate the extreme conditions with ease.
--e 
-================================================================================
 
-Naxxilian [TIER C]
+# Naxxilian [TIER C]
 
 Weapon Preference: Phasers and Assault Pods
 
@@ -656,10 +612,8 @@ The Naxxilian approach to diplomacy is straightforward — they respect strength
 When operating as pirate factions, Naxxilian pirates are aggressive raiders. Their heavily armed phaser ships and boarding capability make them formidable opponents. They harass targets, capture ships aggressively, and fight with determination before withdrawing. Their pirate fleets are built for direct confrontation rather than the subtlety of smuggling or mercenary work.
 
 Many Naxxilians live in small tribal encampments, though they also have highly developed urban areas filled with advanced industries such as starship construction. Naxxilians normally live on the tundra wastelands of Ice Glacial planets, but can sometimes also be found in the polar and mountain areas of Continental planets.
--e 
-================================================================================
 
-Ortain [TIER C]
+# Ortain [TIER C]
 
 Weapon Preference: Railguns and Ion weapons
 
@@ -682,10 +636,8 @@ Their homeworld defense priority is elevated, reflecting their paranoia about ex
 When operating as pirate factions, Ortain pirates function as professional mercenary contractors. Their military programming makes them reliable and efficient, and they honor contracts with mechanical precision. They accept both attack and defense missions, applying the same systematic approach to piracy that they bring to conventional warfare.
 
 The machine Ortain inhabit Sandy Desert planets, building functional military installations in the harsh terrain where their mechanical bodies require no environmental comforts.
--e 
-================================================================================
 
-Paratis [TIER C]
+# Paratis [TIER C]
 
 Weapon Preference: Missiles
 
@@ -708,10 +660,8 @@ Their fleet maintenance and war weariness tolerance have been tuned to support a
 When operating as pirate factions, Paratis pirates function as mercenary contractors. Their competitive nature makes them reliable contract workers who want to prove their skill, though their tendency toward betrayal means clients should watch for last-minute defections to higher bidders.
 
 The Paratis inhabit Marshy Swamp planets, building isolated enclaves where each individual or small group plots independently, only gathering for The Game.
--e 
-================================================================================
 
-Phaerax [TIER C]
+# Phaerax [TIER C]
 
 Weapon Preference: Beams and Assault Pods
 
@@ -730,10 +680,8 @@ They view weaker races as targets for expansion and show little interest in trad
 Their pirate factions are aggressive raiders who leverage their beam weapons and assault pods to devastating effect. Phaerax pirate capital ships carry six assault pods, making them among the most dangerous boarding threats any merchant vessel can encounter. They fight with determination and harass targets relentlessly.
 
 Phaerax society lives in elaborate glass tunnels under the sand, having become masters at drilling underground. Their vast subterranean complexes on Sandy Desert planets house both their civilian population and their extensive military training facilities, where young Phaerax are taught to use their microwave abilities and boarding tactics from an early age. Despite their warrior culture, the Phaerax possess a sophisticated aesthetic sensibility — their glass tunnels are considered exceedingly beautiful by the outsiders who have been permitted to see them.
--e 
-================================================================================
 
-Quameno [TIER B]
+# Quameno [TIER B]
 
 Weapon Preference: Graviton Beams and Area Weapons
 
@@ -756,10 +704,8 @@ Their graviton beam and area weapons provide formidable defensive capability for
 When operating as pirate factions, Quameno pirates are timid scavengers who prioritize research above all else. Even their pirate factions maintain higher research investment than most legitimate empires, and their tiny fleets avoid combat at every opportunity.
 
 Quameno communities typically live in semi-submerged, high-tech biodomes in the shallow coastal areas of Ocean planets, where the water keeps them comfortable and the isolation keeps them focused.
--e 
-================================================================================
 
-Riktoh [TIER C]
+# Riktoh [TIER C]
 
 Weapon Preference: Missiles
 
@@ -782,10 +728,8 @@ The Riktoh live in small communities where land is divided up by wealth. Border 
 When operating as pirate factions, Riktoh pirates are sophisticated smuggler networks with the highest trade priority of any pirate faction. They invest heavily in civilian freighter and mining infrastructure, and their smuggling operations generate enormous profits. They avoid direct combat entirely, preferring to build commercial empires in the shadows.
 
 The Riktoh inhabit Sandy Desert planets, where their small communities sprawl across the arid landscape in a patchwork of competing estates and trading posts.
--e 
-================================================================================
 
-Securan [TIER D]
+# Securan [TIER D]
 
 Weapon Preference: Torpedoes and Fighters
 
@@ -806,10 +750,8 @@ Their military technology combines torpedoes with carrier-based fighters, provid
 When operating as pirate factions, Securan pirates are timid scavengers who maintain their tourism focus even in lawlessness. Their pirate factions are among the least threatening in the galaxy, with small fleets that flee immediately from confrontation. Even as pirates, the Securan would rather cook you dinner than rob you.
 
 Securan inhabit the vast open plains of Sandy Desert planets, where they build communities centered around performance halls, open-air kitchens, and elaborately decorated guest quarters.
--e 
-================================================================================
 
-Shakturi [TIER S]
+# Shakturi [TIER S]
 
 Weapon Preference: Torpedoes and Missiles
 
@@ -832,10 +774,8 @@ They possess the most advanced hyperdrive technology in the galaxy through the S
 When operating as pirate factions, Shakturi pirates are the most dangerous raiders in the galaxy alongside the Keskudons. Their fleets are large, heavily armed, and fight with maximum aggression. They exterminate every population they encounter and show no interest in smuggling, trade, or mercenary work. Shakturi piracy is simply conquest by another name.
 
 The Shakturi inhabit Sandy Desert planets, though their true homeworld lies in another galaxy entirely. Their colonies in this galaxy are staging grounds for the invasion that ancient legends warned of.
--e 
-================================================================================
 
-Shandar [TIER D]
+# Shandar [TIER D]
 
 Weapon Preference: Fighters and Missiles
 
@@ -856,10 +796,8 @@ Their military technology combines fighters with missiles — weapons that can b
 When operating as pirate factions, Shandar pirates are timid scavengers with the smallest fleets and lowest aggression of any pirate type. They drift through space at their own leisurely pace, picking up discarded cargo and avoiding conflict entirely. A Shandar pirate fleet encountering a convoy would likely pass it by rather than risk the disruption to their otherwise pleasant existence.
 
 The Shandar build their communities exclusively on Volcanic planets, clustering around geothermal vents and lava flows. Their settlements are instantly recognizable by the distinctive smooth-rock architecture formed by their lava-casting technique, often decorated with the gemstones they prize above all other material possessions.
--e 
-================================================================================
 
-Sluken [TIER B]
+# Sluken [TIER B]
 
 Weapon Preference: Beams and Bombardment
 
@@ -882,10 +820,8 @@ The Boskara are their natural allies — the only race in the galaxy that the Sl
 When operating as pirate factions, Sluken pirates are aggressive raiders. Their beam weapons and bombardment capability make them destructive opponents, and they fight with determination. They break treaties freely and show no interest in smuggling or mercenary contracts — Sluken pirates exist to raid, capture, and destroy.
 
 Sluken are found in dry temperate regions of Continental and Marshy Swamp planets, building communities that blend advanced technology with their macabre cultural aesthetics.
--e 
-================================================================================
 
-Tairoshan [TIER C]
+# Tairoshan [TIER C]
 
 Weapon Preference: Torpedoes and Fighters
 
@@ -908,10 +844,8 @@ Their military technology combines torpedoes with carrier-based fighters — wea
 When operating as pirate factions, Tairoshan pirates are smuggler networks that leverage their diplomatic skills and trading relationships. They avoid combat entirely, invest in civilian infrastructure, and seek alliances even as pirates. Tairoshan pirate leaders spend more on diplomatic gifts than on weapons.
 
 Tairoshans usually stick together in large communities, able to easily colonize any water-based planets where their amphibious nature allows them to thrive.
--e 
-================================================================================
 
-Tarapin [TIER C]
+# Tarapin [TIER C]
 
 Weapon Preference: Missiles and Fighters
 
@@ -932,10 +866,8 @@ The Tarapin's war willingness is moderate — they are not aggressive by nature,
 When operating as pirate factions, Tarapin pirates are opportunistic scavengers. Their small fleets of missile and fighter ships operate on the margins of galactic conflict, avoiding direct confrontation and salvaging what they can. Even as pirates, the Tarapin maintain their clan structure, with each pirate faction essentially operating as a family enterprise rather than an organized criminal network.
 
 The Tarapin inhabit Marshy Swamp planets, where their amphibious nature allows them to build communities that span both land and water. Their architecture reflects their clan-based society, with distinct family compounds clustered around shared communal spaces where the clans gather to celebrate their shared freedom.
--e 
-================================================================================
 
-Teekan [TIER D]
+# Teekan [TIER D]
 
 Weapon Preference: Missiles
 
@@ -958,10 +890,8 @@ Their tourism and trade priorities are high, reflecting a culture that values co
 When operating as pirate factions, Teekan pirates are sophisticated smuggler networks. They invest heavily in civilian trade infrastructure, build fleets of freighters and mining ships, and avoid direct combat entirely. Teekan smugglers are among the most profitable pirate operations in the galaxy, leveraging their natural trading instincts to move contraband with remarkable efficiency.
 
 Teekan inhabit the vast desert wastelands of Sandy Desert planets, where their camps dot the landscape like a constellation of temporary markets.
--e 
-================================================================================
 
-Ugnari [TIER C]
+# Ugnari [TIER C]
 
 Weapon Preference: Phasers
 
@@ -984,10 +914,8 @@ Their approach to warfare is cautious. Their war willingness is moderate, and th
 When operating as pirate factions, Ugnari pirates are natural smuggler networks. Their instinctive understanding of trade, combined with their cultural acceptance of deception, makes them exceptionally effective at moving contraband across borders. They invest heavily in civilian infrastructure and avoid combat, preferring to build profitable smuggling empires in the shadows. Ugnari pirate leaders are often the wealthiest individuals in their sector, not through violence, but through an endless series of clever deals.
 
 Ugnari inhabit the tundra wastelands of Ice Glacial planets. They typically build large cities deep underground in vast ice caves and tunnels, where their gambling halls and trading bazaars bustle with activity around the clock.
--e 
-================================================================================
 
-Visareen [TIER C]
+# Visareen [TIER C]
 
 Weapon Preference: Missiles
 
@@ -1010,10 +938,8 @@ Their approach to intelligence and espionage is measured. They maintain adequate
 When operating as pirate factions, Visareen pirates are timid scavengers whose large-looking fleets are actually quite small and lightly armed. Even as pirates, the Visareen prefer the appearance of strength to its actual exercise. Their pirate forces flee from genuine threats and operate on the margins of conflict.
 
 The Visareen live in large, spread-out communities all centered around their own temples built to hear the frequent preaching of their leader. These temple-cities, with their military parade grounds and ceremonial armories, dominate the landscape of the Marshy Swamp planets they call home.
--e 
-================================================================================
 
-Wekkarus [TIER C]
+# Wekkarus [TIER C]
 
 Weapon Preference: Beams (PulseWave)
 
@@ -1036,10 +962,8 @@ Their hyper-deny technology research reflects their territorial mindset — the 
 When operating as pirate factions, Wekkarus pirates are reclusive scavengers who maintain their defensive, isolationist nature even outside the law. Their small fleets avoid combat and operate independently, with no interest in alliances, smuggling contracts, or mercenary work. They simply want to be left alone.
 
 The Wekkarus inhabit the deepest regions of Ocean planets, where their underwater cities glow with the energy of their force-fields, visible for kilometers through the dark waters like beacons of technological achievement amid the primordial ocean.
--e 
-================================================================================
 
-XHumans [TIER C]
+# XHumans [TIER C]
 
 Weapon Preference: Gravitic
 
@@ -1064,10 +988,8 @@ XHumans and Humans find each other detestable. Something about the extreme famil
 When operating as pirate factions, XHuman pirates are aggressive raiders. Their gravitic weapons and cybernetic coordination make them formidable opponents, and they fight with the ruthless efficiency of a networked collective.
 
 XHumans inhabit Continental planets, building networked communities connected by the cybernetic infrastructure that defines their society.
--e 
-================================================================================
 
-Ylta [TIER C]
+# Ylta [TIER C]
 
 Weapon Preference: Beams and Fighters
 
@@ -1090,10 +1012,8 @@ Their trade priorities are moderate — they value wealth but prefer to seize it
 When operating as pirate factions, Ylta pirates function as mercenary contractors with elevated aggression. Their carrier-capable ships and beam weapons make them effective combat forces, and they build more carriers than most pirate factions.
 
 The Ylta inhabit Continental planets, building temple-cities where spiritual ceremonies and military parades share the same grand avenues.
--e 
-================================================================================
 
-Yor [TIER C]
+# Yor [TIER C]
 
 Weapon Preference: Phasers
 
@@ -1116,10 +1036,8 @@ Their fleet composition includes carrier support alongside their phaser warships
 When operating as pirate factions, Yor pirates are aggressive raiders driven by the same expansionist instinct that defines their civilization. They capture ships and bases to add to their growing pirate empire, showing no interest in smuggling, trade, or mercenary contracts. Yor pirate factions are essentially small empires in waiting, building toward the critical mass needed to establish legitimate colonies.
 
 The Yor inhabit Sandy Desert planets, where their sprawling hive-warrens spread across the landscape like an organic stain, growing larger with each passing year.
--e 
-================================================================================
 
-Zakkal [TIER C]
+# Zakkal [TIER C]
 
 Weapon Preference: Railguns, Area-of-Effect and Fighters
 
@@ -1144,10 +1062,8 @@ Their military technology combines railguns with area-effect weapons and carrier
 When operating as pirate factions, Zakkal pirates are timid scavengers. Their small carrier-capable fleets operate on the margins of conflict, and they flee from any significant threat. Even as pirates, the Zakkal maintain their cooperative, non-aggressive nature.
 
 The Zakkal inhabit Sandy Desert planets, where their communities blend Human architectural sensibilities with Securan biological adaptations.
--e 
-================================================================================
 
-Zenox [TIER B]
+# Zenox [TIER B]
 
 Weapon Preference: Torpedoes with Ion support
 
@@ -1170,5 +1086,3 @@ Their approach to warfare is characterized by extreme caution. Their war willing
 When operating as pirate factions, Zenox pirates are scholarly scavengers. Even their pirate factions maintain higher research investment than most legitimate empires, and their small fleets avoid combat at every opportunity. Zenox pirates are more likely to be found cataloging ancient artifacts than raiding merchant convoys.
 
 Zenox typically live on the rolling plains of Continental planets or the mountainous areas of Marshy Swamp planets, where their great academies and archive-cities preserve the memory of the galaxy.
--e 
-================================================================================
