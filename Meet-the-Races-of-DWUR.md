@@ -2,7 +2,7 @@
 
 I admit to having favorites. This race balance pass is my attempt at splitting up the 46 races into general tiers of capability and, thus, difficulty in either playing against or as.
 
-I have made some arbitrary decisions on which races should exist in which tier. These tiers help me guide racial stat balancing.
+I have made some arbitrary decisions on which races should exist in which tier. These tiers help me guide racial stat balancing. You probably will disagree with some of my placements. Feel free to edit my changes to your wants in your own files.
 
 TIER S — Ancient Apex
   Mechanoid, Shakturi
@@ -36,6 +36,8 @@ TIER D — Underdogs
   challenging or unconventional playstyle.
 
 # Abbidon [TIER C]
+
+<img width="1553" height="636" alt="Abbidon" src="https://github.com/user-attachments/assets/d4cdde93-4bed-47b8-a232-5742938b50fb" />
 
 Weapon Preference: Beams and Area-Effect with Ion support
 Government: No preference (random)
