@@ -129,7 +129,7 @@ The Amonkrie inhabit the frozen caverns and subsurface tunnels of Ice planets, b
 
 <img width="1553" alt="Atuuk" src="https://github.com/user-attachments/assets/b7548ea7-72b5-4292-83eb-319e59d22a37" />
 
-**Weapon Preference: **Railguns
+**Weapon Preference:** Railguns
 
 **Government:** No preference (random)
 
@@ -161,7 +161,7 @@ Atuuk live in crude tree-huts on Continental or Marshy Swamp planets, clustered 
 
 **Summary:** Morally rigid avians who judge by ancestry. Exceptional long-range sensors via Far Sight Center. Smuggler pirate archetype focused on covert trade.
 
-**Lore: **The Banoserit are a large flightless bipedal avian race with short legs and exceptionally large hands on long arms. Covered in feathers, the Banoserit are rarely seen without most of their body covered in clothing. They are a dependable species who hold themselves and others to high moral values. Reputation is exceptionally important to them, and they care deeply about how other empires perceive their conduct.
+**Lore:** The Banoserit are a large flightless bipedal avian race with short legs and exceptionally large hands on long arms. Covered in feathers, the Banoserit are rarely seen without most of their body covered in clothing. They are a dependable species who hold themselves and others to high moral values. Reputation is exceptionally important to them, and they care deeply about how other empires perceive their conduct.
 
 To be a Banoserit is to accept total responsibility for your own sins and the sins of your ancestors. They believe that if an individual's ancestors committed morally questionable acts, this tendency runs in the blood, and they will accept the merciless judgment of their own species. This philosophy of inherited moral debt shapes their unique Authoritarian Eugenics government, where breeding rights and social standing are determined by ancestral reputation.
 
