@@ -11,6 +11,7 @@ But as things progressed, I found myself needing more art assets to fill in gaps
 # What does DWUR Change?
 
 Quite a bit, actually. DWUR added/edited:
+* Extensive balance changes to all components to ensure each category and component group has distinct advantages and identities.
 * Incorporated the races from Haree's Expanded Races mod, bringing the total playable races of DWUR to 44.
 * Modified the policies for each of the 44 playable races, to give each race a distinct identity and playstyle when encountering them as opponents.
 * Optimized the design templates for each of the 44 playable races, ensuring that the goals/tendencies of each race's policies and military stances are reflected in their state- and private-sector ships.
