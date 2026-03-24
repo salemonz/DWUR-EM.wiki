@@ -1,4 +1,4 @@
-# DISTANT WORLDS UNIVERSE REFRESHED — RACE BALANCE TIERING
+# RACE BALANCE TIERING
 
 This file contains the lore and tier designations for all 46 races in the
 Distant Worlds Universe Refreshed mod. Tiers are used to guide stat balancing.
