@@ -81,7 +81,7 @@ Ackdarians also inhabit the small islands and shallow coastal areas of Ocean pla
 
 # Akhemal [TIER C]
 
-<img width="1553" alt="Akhemal" src="https://github.com/user-attachments/assets/b746eb94-327a-45c4-b03a-1fe25b527ecc" />
+<img width="1553" alt="Akhemal" src="https://github.com/user-attachments/assets/f973a085-db3a-4f58-96c2-1368e8a4b359" />
 
 **Weapon Preference:** Railguns, Bombardment, Area-of-Effect and Ion
 
@@ -127,13 +127,15 @@ The Amonkrie inhabit the frozen caverns and subsurface tunnels of Ice planets, b
 
 # Atuuk [TIER D]
 
-Weapon Preference: Railguns
+<img width="1553" alt="Atuuk" src="https://github.com/user-attachments/assets/b7548ea7-72b5-4292-83eb-319e59d22a37" />
 
-Government: No preference (random)
+**Weapon Preference: **Railguns
 
-Summary: Primitive, friendly bear-creatures with the highest reproduction rate in the galaxy. Low technology, low war willingness, seek alliances for protection. Organic Armor racial tech.
+**Government:** No preference (random)
 
-Lore: The Atuuk are primitive, short, cuddly bear-like creatures with gold-green fur. They are very friendly but rarely develop sufficient technology to be space-faring. However, with their high reproductive rate — the highest in the galaxy — Atuuk communities can grow with remarkable speed, quickly overwhelming the carrying capacity of their settlements.
+**Summary:** Primitive, friendly bear-creatures with the highest reproduction rate in the galaxy. Low technology, low war willingness, seek alliances for protection. Organic Armor racial tech.
+
+**Lore:** The Atuuk are primitive, short, cuddly bear-like creatures with gold-green fur. They are very friendly but rarely develop sufficient technology to be space-faring. However, with their high reproductive rate — the highest in the galaxy — Atuuk communities can grow with remarkable speed, quickly overwhelming the carrying capacity of their settlements.
 
 They have preserved a detailed oral history reaching back hundreds of generations. Over time they have also developed a complex social order. Each individual must accept their preordained status within the community, or face ostracism. Their unwillingness to tolerate any innovative thinking has caused their culture and technology to stagnate at a fairly primitive level.
 
