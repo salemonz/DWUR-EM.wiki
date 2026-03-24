@@ -39,7 +39,6 @@ TIER D — Underdogs
 
 <img width="1700" alt="Abbidon" src="https://github.com/user-attachments/assets/7d3b207e-4b1f-4921-9024-4e879b6d1c3f" />
 
-
 Weapon Preference: Beams and Area-Effect with Ion support
 Government: No preference (random)
 Summary: Disinterested ocean artists forced into space by catastrophe. Low trade and war priority, high point defense, area denial weapons.
@@ -56,12 +55,11 @@ Abbidon inhabit the oceans and coastal shallows of Ocean planets, where they bui
 
 # Ackdarians [TIER C]
 
+
+
 Weapon Preference: Torpedoes
-
 Government: No preference (random)
-
 Summary: Peaceful, friendly semi-aquatic shipbuilders. Excellent torpedo ships with fuel-efficient TurboThruster engines. Strong alliance-seekers.
-
 Lore: Ackdarians are highly industrious, semi-aquatic marine mammals. They have large webbed hands and feet, making them excellent swimmers. However, their hands are also quite dexterous and they are equally happy living out of water. Ackdarians are intelligent, peaceful, and friendly. They have a rich culture that focuses on the hybrid nature of their living environment, encompassing both water and land.
 
 They excel in building highly maintainable starships. Their technology includes the advanced TurboThruster, an extremely fuel-efficient engine, allowing Ackdarian starships to use less fuel and travel farther. Combined with their natural talent for ship construction, Ackdarian vessels are known throughout the galaxy for their reliability and endurance.
