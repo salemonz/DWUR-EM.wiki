@@ -4,24 +4,24 @@ I admit to having favorites. This race balance pass is my attempt at splitting u
 
 I have made some arbitrary decisions on which races should exist in which tier. These tiers help me guide racial stat balancing. You probably will disagree with some of my placements. Feel free to edit my changes to your wants in your own files.
 
-TIER S — Ancient Apex
+**TIER S** — Ancient Apex
   Mechanoid, Shakturi
   These are the two most powerful races in the game. The Mechanoid is an
   enigmatic guardian race representing the forces of good. The Shakturi are
   the main antagonist, returning as an extragalactic invasion force.
 
-TIER A — Ancient/Powerful
+**TIER A** — Ancient/Powerful
   Lemeresh, Keskudons
   Older, more powerful civilizations. Not as strong as Tier S, but clearly
   above the galactic average. Feared or respected by other races.
 
-TIER B — Above Average
+**TIER B** — Above Average
   Boskara, Humans, Quameno, Zenox, Kiadian, Mortalen, Sluken
   These races have lore-supported advantages — exceptional intelligence,
   unique powerful technology, or being described as among the best in the
   galaxy at something specific.
 
-TIER C — Average
+**TIER C** — Average
   Abbidon, Ackdarians, Akhemal, Amonkrie, Banoserit, Caleph, Dessen,
   Dhayut, Drushocka, Enton, Haakonish, Ikkuro, Jintus, Ketarov, Khemal,
   Napoar, Naxxilian, Ortain, Paratis, Phaerax, Riktoh, Tairoshan,
@@ -29,7 +29,7 @@ TIER C — Average
   The broad middle tier. Each race has its own flavor and niche but no
   overwhelming lore-based advantage or disadvantage.
 
-TIER D — Underdogs
+**TIER D** — Underdogs
   Atuuk, Gizurean, Teekan, Shandar, Securan
   These races have explicit lore limitations — primitive technology, low
   intelligence, passive nature, or lack of ambition. They offer a more
@@ -153,13 +153,15 @@ Atuuk live in crude tree-huts on Continental or Marshy Swamp planets, clustered 
 
 # Banoserit [TIER C]
 
-Weapon Preference: Phasers
+<img width="1553" alt="Banoserit" src="https://github.com/user-attachments/assets/e41b91eb-270c-48d4-92d2-5afc372a448d" />
 
-Government: Authoritarian Eugenics (unique, preferred)
+**Weapon Preference:** Phasers
 
-Summary: Morally rigid avians who judge by ancestry. Exceptional long-range sensors via Far Sight Center. Smuggler pirate archetype focused on covert trade.
+**Government:** Authoritarian Eugenics (unique, preferred)
 
-Lore: The Banoserit are a large flightless bipedal avian race with short legs and exceptionally large hands on long arms. Covered in feathers, the Banoserit are rarely seen without most of their body covered in clothing. They are a dependable species who hold themselves and others to high moral values. Reputation is exceptionally important to them, and they care deeply about how other empires perceive their conduct.
+**Summary:** Morally rigid avians who judge by ancestry. Exceptional long-range sensors via Far Sight Center. Smuggler pirate archetype focused on covert trade.
+
+**Lore: **The Banoserit are a large flightless bipedal avian race with short legs and exceptionally large hands on long arms. Covered in feathers, the Banoserit are rarely seen without most of their body covered in clothing. They are a dependable species who hold themselves and others to high moral values. Reputation is exceptionally important to them, and they care deeply about how other empires perceive their conduct.
 
 To be a Banoserit is to accept total responsibility for your own sins and the sins of your ancestors. They believe that if an individual's ancestors committed morally questionable acts, this tendency runs in the blood, and they will accept the merciless judgment of their own species. This philosophy of inherited moral debt shapes their unique Authoritarian Eugenics government, where breeding rights and social standing are determined by ancestral reputation.
 
@@ -177,11 +179,13 @@ The Banoserit are found in large, unusually vertical cities in the deserts of th
 
 # Boskara [TIER B]
 
-Weapon Preference: Torpedoes and Bombardment
+<img width="1553" alt="Boskara" src="https://github.com/user-attachments/assets/6926c557-1845-4562-b9e0-fb8ba575f818" />
 
-Government: Hive Mind (unique, preferred)
+**Weapon Preference:** Torpedoes and Bombardment
 
-Summary: The galaxy's most violent conquerors. Shaktur FireStorm torpedoes, planetary bombardment, enslavement. Relentless raiders who never retreat and break treaties freely.
+**Government:** Hive Mind (unique, preferred)
+
+**Summary:** The galaxy's most violent conquerors. Shaktur FireStorm torpedoes, planetary bombardment, enslavement. Relentless raiders who never retreat and break treaties freely.
 
 Lore: The Boskara are a ferocious insectoid race with tough exoskeleton skin. They are the most violent and aggressive race in the known galaxy. They excel in combat, using trickery and deceit to gain the upper hand. They are untrustworthy allies who will break treaties without hesitation when it serves their interests.
 
@@ -199,13 +203,15 @@ Boskara typically inhabit the forbidding terrain of Volcanic planets. Communitie
 
 # Caleph [TIER C]
 
-Weapon Preference: Fighters and Torpedoes
+<img width="1553" alt="Caleph" src="https://github.com/user-attachments/assets/7d9565d3-7f4a-422c-8034-91a9a790f5af" />
 
-Government: Feudalism (preferred)
+**Weapon Preference:** Fighters and Torpedoes
 
-Summary: Flying reptile carrier specialists with exclusive Wyrm/Wyvern/Dragoon fighter tree and Multi-Dimension fighter bays. Moderate fleet maintenance edge, feudal caste society.
+**Government: **Feudalism (preferred)
 
-Lore: The Caleph are flying reptiles, large creatures that can have up to a seven-meter wingspan. They vary in size, with more subtle variations in color and appearance. The different variations in the species rarely interbreed. Partially due to this, the Caleph have developed a strong caste-based society, with groups defined by physical characteristics that, to the outside observer, might seem too subtle to warrant differentiation. This caste structure naturally lends itself to feudal governance, where loyalty flows upward through a hierarchy of lords.
+**Summary:** Flying reptile carrier specialists with exclusive Wyrm/Wyvern/Dragoon fighter tree and Multi-Dimension fighter bays. Moderate fleet maintenance edge, feudal caste society.
+
+**Lore:** The Caleph are flying reptiles, large creatures that can have up to a seven-meter wingspan. They vary in size, with more subtle variations in color and appearance. The different variations in the species rarely interbreed. Partially due to this, the Caleph have developed a strong caste-based society, with groups defined by physical characteristics that, to the outside observer, might seem too subtle to warrant differentiation. This caste structure naturally lends itself to feudal governance, where loyalty flows upward through a hierarchy of lords.
 
 Because of their natural ability for flight, the Caleph are accustomed to navigating in three-dimensional space. They make extremely good pilots — a talent that extends to the pilots of their distinctive fighter craft. Their natural flight ability has allowed the Caleph to develop the Multi-Dimension Fighter Bay, which holds and repairs fighters much more efficiently than standard hangar bays.
 
@@ -221,13 +227,15 @@ Caleph seek out hot places for their homes. They do not have houses or habitats 
 
 # Dessen [TIER C]
 
-Weapon Preference: Railguns
+<img width="1553" alt="Dessen" src="https://github.com/user-attachments/assets/f2b03b8e-0d45-422d-b7b7-6191e3032247" />
 
-Government: Way of Symbiosis (unique, preferred)
+**Weapon Preference: **Railguns
 
-Summary: Subtle manipulators who draw others into their orbit. Master espionage and trade, shadow warfare with stealth ships, scanner jammers, and aggressive intelligence operations.
+**Government:** Way of Symbiosis (unique, preferred)
 
-Lore: The Dessen come from a planet of intense biological competition. While many predators on their home world evolved to overpower or outhunt other wildlife, the Dessen came to embrace cooperation over outright conquest. They are, as they say in standard language, malleable. They take great pride in adapting their language and customs to best work with the preferences of others, for the benefit of all.
+**Summary:** Subtle manipulators who draw others into their orbit. Master espionage and trade, shadow warfare with stealth ships, scanner jammers, and aggressive intelligence operations.
+
+**Lore:** The Dessen come from a planet of intense biological competition. While many predators on their home world evolved to overpower or outhunt other wildlife, the Dessen came to embrace cooperation over outright conquest. They are, as they say in standard language, malleable. They take great pride in adapting their language and customs to best work with the preferences of others, for the benefit of all.
 
 While this has led to a general harmony among the various sub-sects of the Dessen species, it has also shown the Dessen to be willing cooperators and partners in the galactic community. Their unique Way of Symbiosis government reflects this philosophy — a system where leadership emerges through consensus and mutual adaptation rather than force or election.
 
@@ -243,13 +251,15 @@ The Dessen inhabit Ocean planets, building their communities in coastal regions 
 
 # Dhayut [TIER C]
 
-Weapon Preference: Railguns
+<img width="1553" alt="Dhayut" src="https://github.com/user-attachments/assets/3f70e8a9-7f70-45a4-80f0-b31698a58630" />
 
-Government: Military Dictatorship (preferred)
+**Weapon Preference:** Railguns
 
-Summary: Treacherous arachnid aggressors with the galaxy's highest treaty-breaking willingness. VelocityDrive hyperdrive specialists. Bombardment-capable, enslave conquered populations.
+**Government:** Military Dictatorship (preferred)
 
-Lore: The Dhayut are large, powerful arachnids with a massive distended head, prominent fangs, and dark fur. They are very aggressive and highly unfriendly. They can also prove to be treacherous partners, betraying their allies whenever expedient. Their willingness to break treaties is the highest of any race in the galaxy — agreements with the Dhayut are merely temporary arrangements of convenience, discarded the moment a better opportunity presents itself.
+**Summary:** Treacherous arachnid aggressors with the galaxy's highest treaty-breaking willingness. VelocityDrive hyperdrive specialists. Bombardment-capable, enslave conquered populations.
+
+**Lore: **The Dhayut are large, powerful arachnids with a massive distended head, prominent fangs, and dark fur. They are very aggressive and highly unfriendly. They can also prove to be treacherous partners, betraying their allies whenever expedient. Their willingness to break treaties is the highest of any race in the galaxy — agreements with the Dhayut are merely temporary arrangements of convenience, discarded the moment a better opportunity presents itself.
 
 They reproduce at a low rate, and thus their populations can take some time to grow. This slow growth is offset by their willingness to seize the colonies and populations of others through conquest. When angered, Dhayut can become frenzied and temporarily insane, acting instinctively wild. At these times they are extremely dangerous, becoming totally fearless when attacking.
 
@@ -265,13 +275,15 @@ The natural habitats of the Dhayut are rocky retreats on Sandy Desert planets, b
 
 # Drushocka [TIER C]
 
-Weapon Preference: Gravitic, Area-of-Effect and Ion
+<img width="1553" alt="Drushocka" src="https://github.com/user-attachments/assets/a6b87cc5-b8bd-4d46-a375-93664ec7c71b" />
 
-Government: Feudalism (preferred)
+**Weapon Preference:** Gravitic, Area-of-Effect and Ion
 
-Summary: Rock-like creatures with crystalline armor and energy-control weapons. Physically tough but slow, feudal society, straightforward and inflexible. Raider pirate archetype.
+**Government:** Feudalism (preferred)
 
-Lore: The Drushocka evolved on a world very prone to intense lightning storms, probably resulting in their desire to control energy as best they can. Physically they rather resemble a collection of boulders. They move through the oscillation of moss fibers along their bodies. Suffice to say, they move slowly. However, they make up for this in physical toughness. Since they are predominantly composed of silicate-based materials, they are literally as tough as rock.
+**Summary:** Rock-like creatures with crystalline armor and energy-control weapons. Physically tough but slow, feudal society, straightforward and inflexible. Raider pirate archetype.
+
+**Lore:** The Drushocka evolved on a world very prone to intense lightning storms, probably resulting in their desire to control energy as best they can. Physically they rather resemble a collection of boulders. They move through the oscillation of moss fibers along their bodies. Suffice to say, they move slowly. However, they make up for this in physical toughness. Since they are predominantly composed of silicate-based materials, they are literally as tough as rock.
 
 It is believed that the Drushocka follow a dictatorial feudal system, with each lesser caste swearing allegiance to a lord above it, and those lords swearing allegiance to a ruler who is chosen by the former ruler before death. The Drushocka are best characterized as inflexible and straightforward. They see a goal, they move towards it, and they attain it.
 
@@ -289,13 +301,15 @@ Drushocka inhabit the harsh terrain of Volcanic planets, where lightning storms 
 
 # Enton [TIER C]
 
-Weapon Preference: Graviton Beams and Area Weapons
+<img width="1553" alt="Enton" src="https://github.com/user-attachments/assets/dc5d5ca3-3141-4703-9481-440e28e3b782" />
 
-Government: No preference (random)
+**Weapon Preference:** Graviton Beams and Area Weapons
 
-Summary: Cautious, solitary humanoids related to the Kiadian. Disbelieve Mask stealth sensors, graviton beam specialists. Low trade interest, prefer to observe from the shadows.
+**Government:** No preference (random)
 
-Lore: The Enton are short humanoids with pale, greyish-brown skin. They appear to have large heads for their bodies and move in a slow, purposeful manner. Other races find Enton hard to empathize with in conversation because of their mostly expressionless behavior. They rarely display emotion and communicate with a measured precision that others interpret as coldness.
+**Summary:** Cautious, solitary humanoids related to the Kiadian. Disbelieve Mask stealth sensors, graviton beam specialists. Low trade interest, prefer to observe from the shadows.
+
+**Lore:** The Enton are short humanoids with pale, greyish-brown skin. They appear to have large heads for their bodies and move in a slow, purposeful manner. Other races find Enton hard to empathize with in conversation because of their mostly expressionless behavior. They rarely display emotion and communicate with a measured precision that others interpret as coldness.
 
 The Enton are closely related to the Kiadian. The historical genetic relationship is unclear, and both the Enton and the Kiadian have their own ideas about why their genes are so similar. Whatever the truth, the Enton share the Kiadian's intellectual capacity but channel it in a very different direction — toward observation, secrecy, and solitary study rather than alliance-building and honor.
 
@@ -313,13 +327,15 @@ The Enton inhabit Continental planets, building small, isolated outposts that ar
 
 # Gizurean [TIER D]
 
-Weapon Preference: Beams and Bombardment
+<img width="1553" alt="Gizurean" src="https://github.com/user-attachments/assets/2fafdd54-088c-44ae-b828-f6e672c1a645" />
 
-Government: Hive Mind (unique, preferred)
+**Weapon Preference:** Beams and Bombardment
 
-Summary: Aggressive, unintelligent tribal insects with high reproduction. Bombardment-capable beam ships, raid and harass. Low research priority, expansionist swarm tactics.
+**Government:** Hive Mind (unique, preferred)
 
-Lore: The Gizurean are an insectoid race with four arms. They can also fly short distances with their wings. They are aggressive and unfriendly, though not very intelligent. Gizurean tend to be highly belligerent. They often make inflammatory claims of their own tribal superiority, viciously mocking and insulting other tribes. This leads to frequent inter-tribal battles that sometimes devastate entire colonies before any external enemy arrives.
+**Summary:** Aggressive, unintelligent tribal insects with high reproduction. Bombardment-capable beam ships, raid and harass. Low research priority, expansionist swarm tactics.
+
+**Lore:** The Gizurean are an insectoid race with four arms. They can also fly short distances with their wings. They are aggressive and unfriendly, though not very intelligent. Gizurean tend to be highly belligerent. They often make inflammatory claims of their own tribal superiority, viciously mocking and insulting other tribes. This leads to frequent inter-tribal battles that sometimes devastate entire colonies before any external enemy arrives.
 
 Gizurean have an intense dislike of other alien races, especially non-insectoid races. This trait makes it very difficult to peacefully assimilate Gizurean into an empire. Their Hive Mind government channels this tribal aggression into a unified purpose, but it does not make them any more reasonable — it simply ensures the entire swarm attacks in the same direction.
 
