@@ -1,8 +1,5 @@
 # Race changes
 
-Distant Worlds Universe Refreshed — Race Balance Changelog
-==========================================================
-
 This update introduces the first pass of race balance changes for DWU 
 Refreshed. The goal is to ensure every race feels distinct and has a 
 clear identity rooted in its lore, with meaningful strengths and 
